@@ -1,0 +1,39 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 7,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "sv",
+   "gl": "SE",
+   "ceid": "SE:sv",
+   "themen": [
+    {
+     "thema": "Sverige",
+     "suche": "(robot OR robotar OR datacenter OR \"artificiell intelligens\") Sverige"
+    },
+    {
+     "thema": "Robotar",
+     "suche": "\"humanoid robot\" OR \"humanoida robotar\" OR robothund OR robotar"
+    },
+    {
+     "thema": "Självkörande",
+     "suche": "robotaxi OR \"självkörande bilar\" OR \"självkörande lastbil\""
+    },
+    {
+     "thema": "Datacenter",
+     "suche": "datacenter megawatt OR datacenter AI"
+    },
+    {
+     "thema": "Handel",
+     "suche": "Nvidia Kina export OR \"AI-chip\" Kina"
+    },
+    {
+     "thema": "Omsorg och hem",
+     "suche": "robot äldreboende OR robotdammsugare OR robotgräsklippare"
+    }
+   ]
+  }
+ ],
+ "max_pro_tag": 5
+}
