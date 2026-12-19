@@ -1,18 +1,11 @@
 {
- "aktualisiert": "2026-12-19T11:21:05.383823+00:00",
+ "aktualisiert": "2026-12-19T11:28:21.059506+00:00",
  "meldungen": [
   {
    "titel": "Klartecken för tre stora datacenter i Vasa",
    "quelle": "DagensNaringsliv.se",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbG1VQkRDb3VXemVTV2NGMzRMOWJOOUhRSTJObGZkV0N1dktpTmpwOFpZYjcwSlRGRDAtc3BMTUV4QWxRVHFNb0o4TjdKOENMM1BOTEJwWmJpTFIyLS10azMxNVlJZ2dWM2Myb0o0Z0xQX0I1d2d0TUo3Wm92MThRVFFnNGROTzZ0Q1RmbVZJRQ?oc=5",
    "datum": "2026-12-19T11:18:42+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmxJWHNnbUFNbFdDUnFKcGJDSmh3N3dvUHl1MFRhVU1OdHlGZWtlQ0dOdHBFSURPNnpFekRsSl9vXzUtSW1NZlBZdXd5T1NhS3FnX1VsU1ozYXBLbm44dFVBb1FYb01DeVozMm1kU3Q0Smd0YTNqRGhvN2NYZW9fMlYzZS1RUUpFZ1pkSjVMcnJnNUZlbUkyZlF6NG5kREhqVk1JMWNVVQ?oc=5",
-   "datum": "2026-12-19T09:16:39+00:00",
    "thema": "Datacenter"
   },
   {
@@ -28,6 +21,13 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdaMjdHdjJIVWdVUTFmTXR4TUNGaW9hSnJNNXdDZXZVaWRqaGw0OFd3WXFBR1F2SE9obzcyeFNPcl9iZFI3NEt3R09ueWNQNl9tc2VleU8zcG1LMkU3NXctUmZMUG9mUmdMWUl6Q1pwbmpRTTdKQ2tVb0lCWFpVNmlYbHRUY25pSjN6UzR6WExVN3lnUkN4dFZlelJpOWdfaHNhZkpBU0tWbm5QRGRUQQ?oc=5",
    "datum": "2026-12-19T08:42:20+00:00",
    "thema": "Handel"
+  },
+  {
+   "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmxJWHNnbUFNbFdDUnFKcGJDSmh3N3dvUHl1MFRhVU1OdHlGZWtlQ0dOdHBFSURPNnpFekRsSl9vXzUtSW1NZlBZdXd5T1NhS3FnX1VsU1ozYXBLbm44dFVBb1FYb01DeVozMm1kU3Q0Smd0YTNqRGhvN2NYZW9fMlYzZS1RUUpFZ1pkSjVMcnJnNUZlbUkyZlF6NG5kREhqVk1JMWNVVQ?oc=5",
+   "datum": "2026-12-19T08:16:42+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Flytande offshore-datacenter: En ny riktning för att möta AI:s energibehov.",
@@ -65,10 +65,10 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Våldsam brand på fransk försvarsfabrik",
-   "quelle": "Göteborgs-Posten",
-   "link": "https://www.gp.se/nyheter/varlden/valdsam-brand-pa-fransk-forsvarsfabrik.f7a7289b-fd20-5cce-aeaa-dd8535f66da3",
-   "datum": "2026-12-19T02:32:00+00:00",
+   "titel": "Rysk humanoid robot visar upp imponerande förmågor.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1dqM3g5YTc3RzJSMzJWSkZXc25KVzN4dTBFRUNqTi0xZURaMW9oOG51ZHY2YUQxRVpqYkVfQno1YzRjenlnX05yVTdjS2dNbXpyMllfWGdkWV9ZNWx3MEhWeGNyUUJDeHpBNEw2NngzUC1kTkR5eEVsZ3dVZXdkLXhtNA?oc=5",
+   "datum": "2026-12-19T01:56:12+00:00",
    "thema": "Robotar"
   },
   {
@@ -80,11 +80,20 @@
    "text": "Wayve och Uber har sedan september erbjudit självkörande taxibilar i London. Enligt Wayve har mer än 140 000 londonbor anmält sig för att kunna matchas med en sådan bil. Flottan består av 15 Ford Mustang Mach-E. En säkerhetsförare sitter i framsätet utan att röra ratt eller pedaler, men i regel styrs bilen av en AI-förare."
   },
   {
+   "titel": "Wayve testar självkörande taxibilar i London med Uber",
+   "quelle": "Daily Mail",
+   "link": "https://www.dailymail.com/sciencetech/article-16376917/Driverless-taxis-Londons-safety-test.html",
+   "datum": "2026-12-19T00:42:00+00:00",
+   "thema": "Självkörande",
+   "text": "Wayve och Uber har sedan i september erbjudit självkörande taxibilar i London. Enligt Wayve används för närvarande 15 bilar som tar emot riktiga kunder, och över 140 000 londonbor har anmält intresse. Bilarna är Ford Mustang Mach-E med en säkerhetsförare i framsätet. Vanligtvis styrs de av en AI-förare. Wayve visar också ett verktyg för att förutse farliga situationer."
+  },
+  {
    "titel": "AI-professorn om Stubbs varning: Verkliga hotet är inte skenande robotar",
    "quelle": "Vasabladet",
    "link": "https://www.vasabladet.fi/inrikes/ai-professorn-om-stubbs-varning-verkliga-hotet-ar-inte-skenande-robotar/",
    "datum": "2026-12-19T00:00:00+00:00",
-   "thema": "Robotar"
+   "thema": "Robotar",
+   "text": "President Alexander Stubb har varnat för att en AI-katastrof i någon form kan inträffa inom de närmaste sex månaderna. Varningen framfördes under veckans G20-möte. AI-forskaren Arno Solin anser att oron delvis är befogad. Enligt honom ser hotet dock annorlunda ut än många kanske tror, och det är den bilden artikeln fokuserar på."
   },
   {
    "titel": "Huawei siktar på att leverera fler än 2 miljoner AI-chips till 2027.",
@@ -100,6 +109,13 @@
    "datum": "2026-12-18T23:00:00+00:00",
    "thema": "Självkörande",
    "text": "Självkörande taxibilar finns redan i USA och Kina, där vissa företag kör passagerare inom avgränsade områden. Waymo har över 4 000 fordon i 15 storstadsområden i USA. Enligt artikeln visar kördata att självkörande bilar är inblandade i färre krockar än bilar som körs av människor. Tolv europeiska länder har godkänt Teslas förarassistanssystem. Godkännandet gäller i första hand nya fordon."
+  },
+  {
+   "titel": "Huang erkänner: Nvidia-chip har hamnat i Kina",
+   "quelle": "TradeVenue",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTU1QVkxBb2NfMlRYSmg4NDJlMlhaSS01SGZpbEVlQjZaUEhxQ3VlbDJuLUlpN25RN2J5MjNnSXJzRUlaMUd1VzZGSDMzYnNVc29SWDhfRFpyZklseGx5WVNIWWU4T1Q5azNNRnVUd1ZabVFsM3R5dU55NGg3cFh2Y05OdGV6dmNoeGc?oc=5",
+   "datum": "2026-12-18T22:19:59+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Forskaren i Halmstad: Efterlyser mer transparens kring datacenter",
@@ -159,13 +175,6 @@
    "thema": "Robotar"
   },
   {
-   "titel": "Storbrand på fransk försvarsfabrik",
-   "quelle": "Nyheter24",
-   "link": "https://nyheter24.se/nyheter/utrikes/1540687-valdsam-brand-pa-fransk-forsvarsfabrik",
-   "datum": "2026-12-18T13:38:00+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "Hyundais plan på ett AI-datacenter i Saemangeum växer till omkring 10 biljoner KRW",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWdjNlVBZGJWR0RHNmJYX0F6TVc3N2pKQzFFUXd1RXg5NDlOU1VHN2FWWjFTRHNGZDBGWE9LYnNpSjVKSjd1OVJRRjgxRTNqR3dvUDlaYTIzOUtKRGplYnZJcXhzeVpCZHVqMFlnZks4UGxQRVJpVE1Ock1PUmxtNzlRSDJOeHktUW5qSUNlZkR5VXNOWUtuOWNyUQ?oc=5",
@@ -191,13 +200,6 @@
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ1dTUW9wQmNiOWZobDNqd1dMd3BDaHpJQWliS1VBN0hxZ2dReFhVMnlFZWxRYTJzalEtNlRvMy1hUkFrX1d3WHdSY0hmTUpWUHNLV1ZYZzNzWUtweGxpWEhvYzJreUdLQlRrWU5wWXdEVkpVQnl5cll2U3lXNjV4ejAydVoySHBlajFuUVg1WWFrbVozRGMzb2k2R1RUZmVSTFVQODh0RjBPbjFXem1LOEVsN0lfZjh0MFBNcA?oc=5",
    "datum": "2026-12-18T10:26:48+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Den amerikanska kongressen utökar utredningen av export av AI-chip.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVRWMEsxZU5pQjRodDFHdUhFT2tWcV80SEJqT0w0NGFNal95NWhDM1dfSkFvcW1sVzRnMmhCLXhUX2tuX1JsRHlxZmJPRmFNXzduNWNpaVA5NVBpeFhDNzZvVDBXZU1oQ0FRMjFVVk1CYnZ5M1daU0hRN1hEWGFXeWZRMA?oc=5",
-   "datum": "2026-12-18T09:52:19+00:00",
    "thema": "Handel"
   },
   {
@@ -248,6 +250,13 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmxWRFFoTFVDdlpMWEN2bWJUVk8xdXlEamZ3dmRDeWRjNzU4TG8tM1piVmx4d2dlUHkxODBDcF96QngzX1NpMVo3NXhNSzdFdXhTZW9WSUhFY1pyb2hnRnBHVERoZFlOWlR2cFV3SUF4bWhFeW9jbG45a3I2VmJXRU9kcXVKVnZNaDZjRDI5dTlmQ1BZY1ZqQ3lrQ0VFTDl2U0ZkV2daVEY?oc=5",
    "datum": "2026-12-18T05:48:19+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Teslas juluppdatering 2026: Grok-AI, Disney+, HBO Max och robotaxi-kommandon rullas ut nu",
+   "quelle": "Teksajten.se",
+   "link": "https://www.msn.com/sv-se/motor/allm%C3%A4nt/teslas-juluppdatering-2026-grok-ai-disney-hbo-max-och-robotaxi-kommandon-rullas-ut-nu/ar-AA2jRESy",
+   "datum": "2026-12-18T05:39:36+00:00",
+   "thema": "Självkörande"
   },
   {
    "titel": "BlackRock byter AI-spår – Atlas Copco och ABB säljer till bygget",
@@ -314,6 +323,13 @@
    "datum": "2026-12-18T00:16:00+00:00",
    "thema": "Sverige",
    "text": "Texten menar att synen på AI-utvecklingen går åt två motsatta håll. I USA tvingas Google ta bort AI-funktioner i skolor, medan näringslivet i Sverige kräver en offensiv politik. Ett upprop till den nytillträdda regeringen har undertecknats av svensk techelit, bland andra grundarna till Lovable, King, Legora och Paradox. Det innehåller tio förslag."
+  },
+  {
+   "titel": "Robotar \"tillverkade i Hue\" för STEM-lekplatser närmare eleverna.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjVTRmFWeUlrZmxjTThvRzliSlBfSHlyY1pUWS05c3pCY180YlNPTlVrOHlsM042ekpDNGlZeG5xRkc2bGE4eEdJZUI1NDJsUEZGLVlhTTVTc1NpR1BYV28tWHBpQjNnT2gyMUZoUW54am05bEZXMmNraW11TkNGQ252V1c?oc=5",
+   "datum": "2026-12-18T00:10:34+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Vad blir den lokala nyttan av datacenter?",
@@ -409,12 +425,12 @@
    "thema": "Sverige"
   },
   {
-   "titel": "Tesla Cybercab visas i Mid Valley Southkey i Johor Bahru",
+   "titel": "Tesla Cybercab visas i Johor Bahru i Malaysia",
    "quelle": "SoyaCincau",
    "link": "https://soyacincau.com/2026/12/19/tesla-cybercab-showcase-mid-valley-soutkey-johor-bahru/",
    "datum": "2026-12-17T16:00:00+00:00",
    "thema": "Självkörande",
-   "text": "Teslas självkörande tvåsitsiga Cybercab visas från 18 december 2026 i The Mall, Mid Valley Southkey i Johor Bahru. Bilen har inget ratt eller pedaler. Besökare kan delta i guidade genomgångar varje timme. Enligt Tesla Malaysia får deltagare som gör en genomgång eller provkörning en presentgåva, så länge lagret räcker. Tesla har inte meddelat någon robotaxitjänst i Malaysia."
+   "text": "Tesla har ställt ut den självkörande tvåsitsiga bilen Cybercab i Tesla Experience Centre vid Mid Valley Southkey i Johor Bahru, från den 18 december 2026. Besökare kan delta i guidade genomgångar varje timme. Enligt Tesla Malaysia får deltagare en presentperk så länge lagret räcker. Enligt Tesla rymmer bagageutrymmet 572 liter. Hur länge utställningen pågår har ännu inte meddelats."
   },
   {
    "titel": "Supermicro lanserar 20PB all-flash-lagringsserver för AI-datacenter",
@@ -435,7 +451,7 @@
    "quelle": "Västerbottens-Kuriren",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVphNlNCaDdoZVE5TDFEaDFCRWw1TzB5clVUdXRVdHJfaUJ3T21NRlZnUmJNSUxEd3E5c200bHNiZWNENHgwem43T1JaWE85QVQ3ZlZnYVpOcklEN0ktREtvZ0MyV1k2WDVGcDROYTFHLS1LTFJ0b2RFaElqTGNDeVRHVl93NkJhZHc4Vml3MC0zQlM4VDVJSQ?oc=5",
    "datum": "2026-12-17T12:07:11+00:00",
-   "thema": "Sverige"
+   "thema": "Datacenter"
   },
   {
    "titel": "Nepal satsar på \"gröna\" AI-centra i bergen.",
@@ -490,13 +506,6 @@
    "thema": "Robotar"
   },
   {
-   "titel": "USA planerar att bygga minst 130 gasdrivna kraftverk för att stödja AI.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlFJbHV5RmdVUjJXdzF4b090a0xLOExtNmVQMlZmUG1haXFBX094SDBkYzlJQXFzQTc0cDBXNThMZjhyM1JxVU91OHNKejlRNXNrZDIxZ3ZJZS1pMDhhZzB5MUR2XzNNS0RhaUZQTjdzOE5jdkFSak5UYlgxUG5JNmtMU0FlLTNscGs4T3JB?oc=5",
-   "datum": "2026-12-17T10:03:35+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Sölvesborg satsar på robot i klassrummet – för elever med hög frånvaro",
    "quelle": "Sydöstran",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTm9tQS1rdFYyZndLQ0tCMTh6MFZkTFU4S3NEWlprZUE5eFZlUG9nVEdONXpMNHBibHV0a1NUTDVqem5DWmhPakxDdlM1UTcybnZLa3hkZGQ4T3d4RWM4bUpiVWRXT3hRRmhSMEpoT2ZZY012SmNFeG1QSmpRcXNMMjNoY3FtNk96a1ZKSFViUml6ckQzMUtLUWJB?oc=5",
@@ -549,6 +558,13 @@
    "text": "Två projekt vid Galaxy Digitals datacentercampus Helios i västra Texas har fått bekräftad baslastklassificering från ERCOT, enligt ett företagsmeddelande den 17 december 2026. De har en sammanlagd bruttoeffekt på 1,63 GW. Enligt bolaget betyder bekräftelsen inte att hela kapaciteten tas i drift. Fas II av Helios I väntas spänningssättas 2027 och fas III av Helios I och II 2028."
   },
   {
+   "titel": "Zenergys nya vd vill bredda kundbasen - ser möjligheter inom försvaret och datacenter",
+   "quelle": "Affärsvärlden",
+   "link": "https://www.affarsvarlden.se/borsnyheter/zenergys-nya-vd-vill-bredda-kundbasen-ser-mojligheter-inom-forsvaret-och-datacenter",
+   "datum": "2026-12-17T05:21:00+00:00",
+   "thema": "Sverige"
+  },
+  {
    "titel": "Ingen skarp AI-varning från Kristersson: \"Lite varsam\"",
    "quelle": "Omni",
    "link": "https://www.msn.com/sv-se/nyheter/other/ingen-skarp-ai-varning-fr%C3%A5n-kristersson-lite-varsam/ar-AA2jMtLQ",
@@ -586,6 +602,13 @@
    "datum": "2026-12-16T23:26:00+00:00",
    "thema": "Sverige",
    "text": "Øyvind L. Vesterdal, vd för Fossefall, anser att den som vill bygga ett stort datacenter bör redovisa vad etableringen ger svensk industri. Svenska kraftnät har pausat besked för elanvändare på minst 50 megawatt till 30 juni 2027. I ansökningskön gällde 8 200 av cirka 28 250 megawatt datacenter. Fossefall planerar en AI-fabrik i Jokkmokk med avtal om 65 megawatt."
+  },
+  {
+   "titel": "Priserna rusar 322 procent – nu blir din mobil tusenlappar dyrare",
+   "quelle": "Dagens PS",
+   "link": "https://www.msn.com/sv-se/ekonomi/allm%C3%A4nt/priserna-rusar-322-procent-nu-blir-din-mobil-tusenlappar-dyrare/ar-AA2jKlfX",
+   "datum": "2026-12-16T22:21:10+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Självkörande Tesla Cybercab stoppades av cyklist på strandpromenad i Miami Beach",
@@ -830,13 +853,6 @@
    "thema": "Självkörande"
   },
   {
-   "titel": "Hur mycket luftföroreningar släpper världens största AI-datacenter ut?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLXNydHZ6Ympzbkd6b3BMRWMxNktQdTNKa0t6a0J4SldXQmJlQjN2eDA3LUZfekN3T252c1RaeEo1VmE2Qkl2SlFrZ09aMGhCeVNBU0ZCXzNzdGZrR0sybjNTcXZUZU9zbExUcVhYWUpUTGRBdkg3R1lFUzdZd0QxQk1BNVRmLVpPVjYtQUVKZEZoQWNOZ203TnhGMkw?oc=5",
-   "datum": "2026-12-16T04:11:51+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "100 AI-termer får nya tecken på brittiskt teckenspråk",
    "quelle": "Omni",
    "link": "https://omni.se/100-ai-termer-far-nya-tecken-pa-brittiskt-teckensprak/a/KLpMOy",
@@ -990,6 +1006,13 @@
    "thema": "Sverige"
   },
   {
+   "titel": "Jätten satsar miljarder på datacenter i AI-boomen",
+   "quelle": "Branschaktuellt",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdFd6LTFQMmozdU9ENFhHalZaOTgweHltdTQ4ZU9QUl9jVi13R29PcmZDaTNSSTFSNms4WXozUWpmQzFybEZVOF93bE9tbEg2TFZJdnR4MlJyYWFSZG9mYkFwMlk5R0U4X0dyVnVvMGFqbGNaQmNzT3ZxQWtGbG5SWWVPb2E4NklFeF9ocndDNXJuTWtwQUdFODVTMEdYcGs?oc=5",
+   "datum": "2026-12-15T13:11:22+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Tesla får grönt ljus – men beslutet möts av hård kritik",
    "quelle": "Vi Bilägare",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3lTaWF0TGJ3aXM2NVo2Ykh3eVZtQlUyMGdTWWVxdHN3VXVEYmM5dmU1aGZqc0MtSThZX1g5Tm5ueGxfV1MxOGItSV83eldyWVpEeklIS3Y4YkJwZmFKTzZxT0hPdG9TclJVX2p3MDRhclQ3bVktNTMyb05MZGw1Z3dtTHlHaEYtNlJSUFVEWkdVMnJMRmFJZVg5OTU?oc=5",
@@ -1055,13 +1078,6 @@
    "text": "Kommunstyrelsen i Sundsvall har sagt ja till ett avtal med Google kring Torsboda Industrial Park. Enligt Sveriges Radio ska Google under tio år bidra med minst 520 miljoner kronor till Timrå och Sundsvall. Enligt DN kan det planerade AI-datacentret på sikt använda mer el än hela Stockholm. Torsboda industripark bedömer över 500 jobb på plats."
   },
   {
-   "titel": "Oracles intäkter rusar – men AI-kostnaderna ökar mer",
-   "quelle": "Omni",
-   "link": "https://www.msn.com/sv-se/ekonomi/allm%C3%A4nt/oracles-int%C3%A4kter-rusar-men-ai-kostnaderna-%C3%B6kar-mer/ar-AA2jB5eT",
-   "datum": "2026-12-15T04:15:11+00:00",
-   "thema": "Datacenter"
-  },
-  {
    "titel": "Sundsvall och Timrå säger ja till Googles datacenter",
    "quelle": "Omni",
    "link": "https://omni.se/sundsvall-och-timra-sager-ja-till-googles-datacenter/a/0v4n0G",
@@ -1076,6 +1092,14 @@
    "datum": "2026-12-15T03:05:00+00:00",
    "thema": "Omsorg och hem",
    "text": "Roborock uppger att priserna sänkts på två robotdammsugare inför julen, med rabatter på upp till 53 procent. Erbjudandet gäller till den 20 december. Qrevo 2 Pro har 25 000 Pa sugkraft och sparar 3 390 kronor, omkring 45 procent. Saros 20 har 36 000 Pa, AI-baserad navigering och kostar under halva rekommenderade priset, besparing på 8 000 kronor."
+  },
+  {
+   "titel": "Fem oväntade saker AI kommer att göra åt dig 2027",
+   "quelle": "Café",
+   "link": "https://www.cafe.se/5-ovantade-saker-ai-kommer-att-gora-at-dig-2027/",
+   "datum": "2026-12-15T02:33:00+00:00",
+   "thema": "Omsorg och hem",
+   "text": "Enligt Simon Beyer, rådgivare och föreläsare inom AI, väntas AI under 2027 börja göra uppgifter åt människor i stället för att bara svara på frågor. Han beskriver AI-agenter som ringer och förhandlar åt användare samt stilassistenter som föreslår plagg. Han menar också att en AI som ibland vägrar ge direkta svar kan göra tänkandet skarpare."
   },
   {
    "titel": "Fabriksarbetarna lär upp AI – som kan ersätta dem",
