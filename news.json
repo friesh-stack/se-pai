@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T11:09:27.259424+00:00",
+ "aktualisiert": "2026-12-20T11:27:52.154308+00:00",
  "meldungen": [
   {
    "titel": "Internationella medier har lovordat investeringsattraktionen hos AI-datacenter i Dong Nai.",
@@ -95,6 +95,14 @@
    "text": "Kaliforniens CPUC har godkänt nya regler för självkörande fordon. Operatörerna måste offentliggöra sitt operativa område, exempelvis städer och tider. Ändringar ska rapporteras till DMV inom en arbetsdag. Tesla hade hävdat att detta kunde avslöja konkurrenskänslig information, men kommissionen valde en mellanväg där tekniska detaljer skyddas. Enligt listor från november 2026 har Tesla Robotaxi LLC tillstånd för tester med säkerhetsförare."
   },
   {
+   "titel": "Kalifornien kräver mer insyn i självkörande robotaxibilar",
+   "quelle": "TecnoAndroid",
+   "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
+   "datum": "2026-12-20T02:21:00+00:00",
+   "thema": "Självkörande",
+   "text": "Den kaliforniska myndigheten CPUC har godkänt nya regler som kräver att företag med självkörande bilar offentliggör var fordonen får köra. Uppgifterna gäller bland annat kartor, tider på dygnet, vägtyper och tillåten hastighet. Ändringar ska rapporteras till DMV inom en arbetsdag. Tesla hade argumenterat att det skulle röja affärshemligheter, men kommissionen valde en mellanväg."
+  },
+  {
    "titel": "Hela vägen: Hur robotar omdefinierar rörelse",
    "quelle": "Mastercard",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUFTdUVQU0RBelhfWmhIbFQ0RmVOSWVQTVJ4RlF5S1V6Wi1GbXp4ZEpPWVRlbTRubWVhTnk5MFlwODlKRlEyWXVTbGxzeVg1eWdKQV9SMEJYT20xUUp3Q29BRS1laFFJaEdvS2lKcU1SdmRqak5aa1VQODVaYnNaUUluRHVUWHhpcFlzQWNFM0Ntdlp0b3hQQWZQRVo5QUZrdmhVcm53?oc=5",
@@ -107,7 +115,7 @@
    "link": "https://www.svd.se/a/qORL9o/min-fejkade-e-handel-rekommenderades-av-ai",
    "datum": "2026-12-20T01:24:00+00:00",
    "thema": "Sverige",
-   "text": "Skribenten testade hur lätt det är att lura en AI-modell. Uppdraget var att få AI-verktygen att rekommendera en produkt som han själv hittat på. Han använde egna AI-verktyg och ett gammalt, misslyckat företagsprojekt. Texten konstaterar att människor lätt litar på AI-svaren och ofta struntar i att kontrollera dem. Enligt skribenten kan andra göra samma sak."
+   "text": "Skribenten testade hur lätt det är att lura en AI-modell. Målet var att få AI:n att rekommendera en produkt som han själv hade hittat på. Han använde egna AI-verktyg och ett gammalt, misslyckat entreprenörsprojekt. Det är lätt att förlita sig på AI-svar utan att dubbelkolla. Om svaren går att manipulera, menar han, kan andra göra samma sak."
   },
   {
    "titel": "Merz AI-satsning ökar trycket på Europas datacenter",
@@ -130,14 +138,6 @@
    "datum": "2026-12-19T23:02:00+00:00",
    "thema": "Datacenter",
    "text": "Skribenten replikerar på Jämtkrafts debattartikel om datacenter. Skribenten menar att datacenter ökar användningen av AI, kan orsaka skenande elpriser och ger stor miljöpåverkan med buller och ljusföroreningar. Enligt skribenten hotar Jämtkraft med att kunderna får betala om etableringen uteblir, vilket skribenten menar beror på bolagets egna brister. Skribenten efterlyser i stället minskad elanvändning för Östersund."
-  },
-  {
-   "titel": "Ledare: Peter Wolodarski: Sverige låter Google sluka Indalsälven mitt i energikrisen",
-   "quelle": "Dagens Nyheter",
-   "link": "https://www.dn.se/ledare/peter-wolodarski-sverige-later-google-sluka-indalsalven-mitt-i-energikrisen/",
-   "datum": "2026-12-19T22:02:00+00:00",
-   "thema": "Sverige",
-   "text": "Artikeln handlar om att AI-frågan har blivit viktig i världspolitiken. Finlands president Alexander Stubb varnade vid G20-mötet i Miami för en AI-katastrof inom sex månader, medan statsminister Ulf Kristersson var mer försiktig. Enligt artikeln bör Sverige se sambandet med energifrågan. Google planerar ett AI-datacenter i Torsboda industripark med ett mål på 1 000 megawatt."
   },
   {
    "titel": "Tesla planerar sälja förarlös Cybercab till privatköpare",
@@ -174,13 +174,6 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSDlhMHpJdjU4ZzBWSkRHRTA3WC1RcW5EQ0lwWWI3QURqSHFEYmRZYm9BUWhvZlNBZHBLRG1wM3ZXTmh2alJaOW9ya2Izelc5UkI1ZGRFbEFIX0VqUEZReEZrV2hLWE1JVDVqRkdEZUhaUlYwbUtTWEVqeTRCaVU0aXd0MGdQU0k?oc=5",
    "datum": "2026-12-19T13:55:46+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Trött på jullåtar – släpper jullåt",
-   "quelle": "Aftonbladet",
-   "link": "https://www.aftonbladet.se/nojesbladet/a/KL33QM/axel-schylstrom-tillbaka-med-jullat-efter-utmattningen-jag-kraschade",
-   "datum": "2026-12-19T10:10:00+00:00",
-   "thema": "Sverige"
   },
   {
    "titel": "Megaspeeds indonesiska dotterbolag misstänks ha smugglat Nvidia-chips värda miljarder dollar till Kina.",
@@ -231,7 +224,7 @@
    "link": "https://www.di.se/debatt/sverige-bor-ta-hem-makten-i-nasta-ai-vag/",
    "datum": "2026-12-19T05:00:00+00:00",
    "thema": "Sverige",
-   "text": "Skribenterna menar att svenska företag och myndigheter bör behålla kontrollen över AI. Många bygger in modeller från stora, främst amerikanska, teknikbolag, vilket ökar beroendet av få utländska aktörer. Enligt artikeln kan ett eget kunskapslager göra språkmodellen utbytbar, så att organisationen äger sin data. Företagsledare uppmanas göra AI-beroendet till en styrelsefråga och politiken att gå från ord till handling."
+   "text": "Debattörer skriver att svenska företag och myndigheter ofta bygger in AI via modeller från stora, främst amerikanska, teknikbolag. Beroendet kan låsa in data och kunskap i plattformar som organisationerna inte kontrollerar. Författarna efterlyser egna AI-modeller, egen beräkningskapacitet och utbyggd grön energi. De föreslår ett eget kunskapslager där språkmodellen blir utbytbar. Företagsledare bör göra AI-beroendet till en styrelsefråga."
   },
   {
    "titel": "AI-drift och energibehov lyfter kärnkraften i energidebatten",
@@ -827,13 +820,6 @@
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yRWc2bURaSmNZanFTRThrdDRFRktULS1UUGN5bVowWi0wUVRTU2tZVFB1eVZtT3NMTEpSSUtZOG80SmhTeEhoelJSaHg3M0JRNVNYb3VJcmZjWTFYelltNWNPZjRVMFNlMUVSbVFNRlE2RGlDa1YyRA?oc=5",
    "datum": "2026-12-16T21:10:43+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Saudiarabien: Skjutit ned robotar",
-   "quelle": "Nyheter24",
-   "link": "https://nyheter24.se/nyheter/utrikes/1539976-saudiarabien-skjutit-ned-robotar",
-   "datum": "2026-12-16T20:29:00+00:00",
    "thema": "Robotar"
   },
   {
@@ -1581,13 +1567,6 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzYUVTektWbWxWVkNJQ0s5Ul85QlVZUlFNSHpSaGVQMXI2Rmp0SE0wbHFDa25XaXk3R2REZXVXdWZXcHctallMUkpJVV9JLXpjUlF3NmZ5LVVZS0ZpM3hJYnVqYUcwMmtkcGt4TncwLVl4NjZvZ3c?oc=5",
    "datum": "2026-12-13T11:41:58+00:00",
    "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Dubai-baserat konglomerat investerar 2,8 miljarder dollar för att bygga AI-datacenter i Dong Nai.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeW0wZTQ2NlloOUk4azV1bm41d196Qk5zMS1nZDVfZk84X3p4alVwR0MwRlBYeUJSWHBRVUZvVTNSUTdLLVVZOVdZNDgxaHFyZ05hY2ZjOFREeTI5c1Z3cGc1al9Sd1dhTXJybDhDNHN6N2pjQUdWLUdnYXZ4ZF9nQk9KMFVWTXFnbGtTNmJZOTN2NC13bFE?oc=5",
-   "datum": "2026-12-13T11:25:16+00:00",
-   "thema": "Datacenter"
   }
  ]
 }
