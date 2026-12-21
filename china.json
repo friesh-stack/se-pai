@@ -1,6 +1,46 @@
 {
- "aktualisiert": "2026-12-20T11:27:48.264462+00:00",
+ "aktualisiert": "2026-12-21T12:20:22.472346+00:00",
  "meldungen": [
+  {
+   "titel": "IM Motors LS9 får testtillstånd för autonom körning i städer",
+   "text": "Bilen IM Motors LS9 har enligt IT Home fått ett testtillstånd för automatisk körning på nivå L4 på stadsgator. På nivå L4 kör bilen inom ett bestämt område utan att föraren behöver ingripa. Modellen kom ut på marknaden den 17 december i fyra varianter. Tre laserssensorer (lidar) registrerar omgivningen. Ett chip från NVIDIA med 700 TOPS, ett mått på datorkraft, bearbetar uppgifterna. En räckviddsförlängare, alltså en liten motor som producerar el till batteriet, kompletterar drivningen. Versionen med tre motorer ger enligt uppgift 550 kilowatt och accelererar till 100 km/h på 3,9 sekunder. Priset vid marknadsintroduktionen ligger enligt källan på 319 800 till 369 800 yuan, med introduktionserbjudanden.",
+   "art": "Selbstfahrend",
+   "bild": "robotaxi",
+   "original": "智己 LS9 获批 L4 级自动驾驶牌照，搭载 Momenta 世界模型三激光",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/045/188.htm",
+   "datum": "2026-12-21T08:56:39+00:00"
+  },
+  {
+   "titel": "GENISOM AI inleder serietillverkning av ledmoduler för robotar",
+   "text": "Dotterbolaget till GENISOM AI i Gui'an i provinsen Guizhou tillverkar nu ledmoduler i serie för fyrbenta robotar och humanoida robotar. En företagsrepresentant sa enligt Guiyang Evening News att en fyrbent robot behöver tolv av dem. Linjen för modellen P65 ska producera cirka 1 500 stycken per dag, och 300 000 per år. En helautomatisk linje för den starkare P85MAX-S ska framöver leverera 800 moduler om dagen. Enligt rapporten ska modulerna minska flaskhalsen för viktiga komponenter. Enligt tillverkarens uppgifter når P65 ett vridmoment, alltså vridkraft, på 48 newtonmeter vid 520 gram. P85MAX-S klarar 220 newtonmeter vid 1,01 kilogram. Enligt företagets egen uppgift har bolaget till juni 2026 byggt över 15 000 robotar som har AI i en kropp.",
+   "art": "Industrie",
+   "bild": "werkbank",
+   "original": "GENISOM AI's Gui'an Subsidiary Ramps Up CHAMP Joint Module Production for Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/genisom-ai-guian-champ-joint-module-production-quadruped-humanoid-robots",
+   "datum": "2026-12-21T06:59:39+00:00"
+  },
+  {
+   "titel": "TaichuAI släpper öppen källkodsmodell ZDTaichu5.1-4B för robotstyrning",
+   "text": "TaichuAI har publicerat modellen ZDTaichu5.1-4B som en version med öppen källkod, alltså med öppet tillgängliga vikter (de inlärda parametrarna). Enligt företaget kopplar den samman perception, planering och robotstyrning. Med 4 miljarder parametrar har den mindre än hälften så många som föregångaren med 9 miljarder. Indata är text, bilder och video, medan utdata är planer och Python-kod för styrning. I genomsnitt får den 71,06 poäng i 14 benchmarks, alltså standardiserade tester, vilket är 8,93 mer än Qwen3.5-4B. I simuleringen RoboDojo nådde en särskilt optimerad version en framgångsgrad på 34,17 procent. Dessa specialvikter är inte öppna. Vikterna finns på Hugging Face och ModelScope, koden finns på GitHub.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "TaichuAI Open-Sources ZDTaichu5.1-4B Multimodal Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/taichuai-zdtaichu5-1-4b-multimodal-embodied-foundation-model-open-source",
+   "datum": "2026-12-21T06:59:37+00:00"
+  },
+  {
+   "titel": "Datalager för AI i robotar öppnat i Yizhuang, handel med data möjlig",
+   "text": "Den 18 december öppnades datalagret hos företaget Kaiwang Shuju i stadsdelen Yizhuang i Peking. Enligt företaget är det världens första färdiga datalager för AI i robotar och bilar i verklig användning, och det är öppet för marknaden. Besökare kan utföra ett enkelt arbete, till exempel en manöveruppgift på en enhet. Deras rörelser sparas som inlärningsmaterial. Fyra områden visar vägen från insamling via träning och användning till handel. Data bearbetas automatiskt, märks, kontrolleras och väljs ut. Enligt företaget har redan 890 000 timmar verklig arbetsdata samlats in. Den kommer från 10 branscher, 94 huvudområden, 322 delområden och 3 251 uppgifter.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+   "datum": "2026-12-21T06:18:00+00:00"
+  },
   {
    "titel": "Test av 6G i Wuhan ska trådlöst koppla ihop robotar och maskiner i fabriken",
    "text": "I Wuhan har ett test inletts som undersöker hur den sjätte mobilgenerationen (6G) kan användas i fabriker. Det följer ett pilotprogram från det kinesiska ministeriet för industri och informationsteknik. Mobiloperatören China Mobile genomför försöket i TCL:s fabrik för luftkonditioneringsaggregat. Det befintliga produktionsnätet förblir oförändrat. Man testar styrning av maskiner, intelligent logistik och digitala tvillingar, alltså virtuella bilder av verkliga anläggningar. Målet är att koppla upp robotarmar och robotar utan kablar, så att produktionslinjer kan byggas om flexibelt. Enligt rapporten visade förbindelsen i testmiljön nästan ingen fördröjning, hög tillförlitlighet och små variationer. Beräkningskraften finns direkt i radiostationerna, inte i molnet. Experter påpekar dock att 6G fortfarande befinner sig i forskningsfasen, vid fastställandet av standarder och i testningen.",
