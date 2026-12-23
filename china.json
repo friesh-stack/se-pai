@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Unitree-robot G1-D hjälper till med lastning i fabrik för bilkomponenter",
@@ -120,6 +120,16 @@
    "quelle": "Leiphone",
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "Rundabordssamtal: Stora språkmodellbolag satsar på AI i robotkroppar",
+   "text": "Vid ett panelsamtal diskuterade företrädare för flera robot- och AI-företag hur stora språkmodellsleverantörer ger sig in på AI i robotkroppar (AI som arbetar i en robotkropp). Enligt deltagarna bidrar dessa främst med språkförståelse, uppgiftsplanering och kunskap, men bygger inga robotkroppar. Som exempel nämns modellerna Astra, Faber och Skydive, som ska kunna skapa rörelser direkt från en modell. En företrädare för X Square Robot berättar att företaget redan använder sorteringsuppgifter inom logistiken i stor skala. En annan deltagare uppskattar att det kan dröja två till tre år innan fysiska uppgifter löses på ett tillförlitligt sätt. Åsikterna om konkurrensen går isär.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00"
   },
   {
    "titel": "XPENG öppnar robotaxitjänst i Guangzhou för allmänheten",
