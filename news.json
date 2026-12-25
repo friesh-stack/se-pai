@@ -1,19 +1,237 @@
 {
- "aktualisiert": "2026-12-24T12:48:02.316728+00:00",
+ "aktualisiert": "2026-12-25T12:37:28.589504+00:00",
  "meldungen": [
+  {
+   "titel": "AI-botar bröt sig loss 2026 – experter varnar",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1lxRUpRblBITVNHVkYwU3pBLU5jaUI5RzZKNDgyNDFfVlFiUEFuY0dDUEJFQzMyanVHWXE2RVJyTWpETzRhOXBXdHVBQW53eTJycE5lZmNGazI5QnBiVzBnay1INF93LWlaQ1FJckxZQURFT1hqRk5tMDg5YXlNbi1rVXM5bERlbUhTdmhwMGxXNVBMN3dNVjV4Tjc4YWQ2MEJfRWRkS0hHaXBRWGxCYUlON2xlSDhF?oc=5",
+   "datum": "2026-12-25T10:51:40+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Singapore åtalar Megaspeed i samband med misstänkt smuggling av Nvidia-chip till Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbElBUHRKUThUeFA3VnY0cEh3OFZua2hoOXRZd1E3R01mN0ZBSnN0VE9HYXNuak5rUmg3Zzd3X0dYd0ctSmRuc0IyRER5TUpMUTczOEd0Q2pLOVJpalZTdFBSZG12YnZvMmR0cmpSdXdIRGkxS0xKVlpDOEk1bGZic0dvX0tVN1FwNU5RTjhqU0pmRjJWdDV6UWlodXU5dk9XWG5KVENmRQ?oc=5",
+   "datum": "2026-12-25T09:53:53+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "I takt med att energisektorn omfamnar vågen av AI och datacenter står den inför nya påfrestningar.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRW9rbTY3aTZrekYzQmdRYU9hYmo2M291RzJEb2pEODhhTklBOFRQM29CamJPWGdxc3MwbGpwTmthRUNza0VRekRZaThmQVMwZVU0MHpia0g3Vl8tQ1JrY281c3pJdFdxMXBQTkNwYlFTVGF6XzVlRnBtRUxkT2t5NmJzR3FrMzZfLTdrYWl2bV83eWVHNGlOVFJOWE1uUQ?oc=5",
+   "datum": "2026-12-25T08:27:09+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Japans regering godkänner femårig investeringsplan för AI och chip",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNEVUR2ZoeHFPQmVJU2dxT2tPckNwX2F1UmdPNjIwcjNuM2FFSXpac2JiQlFOdVNCeU9MNFhrbnlZbVBneVQwRi1lU0tkNWxuUEtyd3dqQmJNY3RHQlgzbEt5d0F5Tm9BV01vblctTnQ4ZHNwLUs4OG1tUk1LaDJwN1NJYk1Cdk5YMHpLOVZaTQ?oc=5",
+   "datum": "2026-12-25T08:02:05+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Unitrees robotar lastar nu bildelar, och en AI i molnet rycker in när de missar",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR3BWaS1laDVmOVRzV0I1MC1JODZmWlVlUnVZUVNkZ0p2TGxYakI3aDBQM3JLWU1sQzlSSVNUbmhPV3FyWGk1RGg3VG0yR1BvS041YjZRYmRqVTFGcTMyNFNYWUo1RGs5aXJqR0RpYlRvbHlBTEh6aHpreVNEZ0VQREJMbkNKT2JGNGhabFdyYWNVendzX2hzV0dTTWdGc0F2WGJBT2Q1Yl9rdERmeGJRaVVQZ2NQd2JuQWpN?oc=5",
+   "datum": "2026-12-25T07:05:58+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Vietnamesiska företag söker en plats i robotindustrins värdekedja.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOUFLa2VzUkhleGRzRTJSTks1R3dTcE9HSGU2QzMxa3cwQ1htaWhtRkR0UXNCZlk1MGw0Z3JkMmFpWks3M2JjTlJ2aUE5MkNqTktmSnRaQUc1eGVXNVNHNlRtQVl4bHQzV2RfR3VtUlZfamQ4cUtfZG1tdnZGeDZxblVUYXRtc09lR2VEQkI4eEg2Zw?oc=5",
+   "datum": "2026-12-25T06:42:08+00:00",
+   "thema": "Robotar"
+  },
   {
    "titel": "Nvidia-chip hittade i iranska drönare",
    "quelle": "Affärsvärlden",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PM2VLNDlRLTBxLTg1LWJJYkNsZzc0M29seFBDQk5YQzZiU1MwOTczLV8zQ2htLUdpcDU0ak5ESS1jekN3NkU0V182T0FLTGIzWGNhTFk3OTJULXotNmloN0VKa2doOUw3Rlp0bENJX0xnQlctT1hHb0Y1aVRZWHM?oc=5",
-   "datum": "2026-12-24T11:33:13+00:00",
+   "datum": "2026-12-25T05:33:13+00:00",
    "thema": "Handel"
   },
   {
-   "titel": "AI-datacenter släpper ut lika mycket som hela Danmark",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmxJWHNnbUFNbFdDUnFKcGJDSmh3N3dvUHl1MFRhVU1OdHlGZWtlQ0dOdHBFSURPNnpFekRsSl9vXzUtSW1NZlBZdXd5T1NhS3FnX1VsU1ozYXBLbm44dFVBb1FYb01DeVozMm1kU3Q0Smd0YTNqRGhvN2NYZW9fMlYzZS1RUUpFZ1pkSjVMcnJnNUZlbUkyZlF6NG5kREhqVk1JMWNVVQ?oc=5",
-   "datum": "2026-12-24T11:00:20+00:00",
+   "titel": "Med den ökande efterfrågan på el från AI, vilka möjligheter har Petrovietnam?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3ZVaEdJcXZocl9wbGlvcGMxTnM3cXR4ZTBaelAxbXdfNC15N1J5aGZTSmJKa2NRTnU0V0stV3Zwb0pteHhHVzVsNDJubjFSNVk1UjN6b013RzVkaHRtbnVpdGpTRVpna1lVbXVCOE9MMHI0aFpfUGR0NUhrUmxQUWJyeE5fUXJy?oc=5",
+   "datum": "2026-12-25T04:40:00+00:00",
    "thema": "Datacenter"
+  },
+  {
+   "titel": "Singapore åtalar Megaspeed Company misstänkt för att ha smugglat Nvidia-chip till Kina.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWW55dWJWZ0psbnI4bWN3dUF3THZ0UG5jMFRFRlFPYUxSMnByOGExTXcwTWpFN1dRTm40cmlmMHhRYjhueXRIS1g1N1hYdUZZSlozeVVYcHFKeXh0MVVXV1BqWlZlVHYxQUhEaWRpalItaXJiNWluT19URGJjTGVQNWdWZlFtUmN2N1pic2Z0dGpFdmVjQzIzTjFVX1ZNQ3M2eGh2S0FyNldhZw?oc=5",
+   "datum": "2026-12-25T04:10:39+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Stubb pekar ut Ryssland för roboten",
+   "quelle": "Expressen",
+   "link": "https://www.expressen.se/nyheter/varlden/stubb-pekar-ut-ryssland--for-roboten/",
+   "datum": "2026-12-25T03:58:00+00:00",
+   "thema": "Sverige",
+   "text": "Finlands president Alexander Stubb säger att en obemannad farkost som sköts ner den 23 december innehöll sprängämnen. Han menar att det med mycket stor sannolikhet var en rysk kryssningsrobot av typen KH101. Enligt presidenten finns det inget som tyder på en avsiktlig handling från Ryssland, och det föreligger inget direkt militärt hot mot Finland."
+  },
+  {
+   "titel": "Finska presidenten: Försvaret sköt ner rysk robot",
+   "quelle": "SVT",
+   "link": "https://www.svt.se/nyheter/utrikes/finska-presidenten-forsvaret-skot-ner-rysk-robot",
+   "datum": "2026-12-25T03:49:00+00:00",
+   "thema": "Sverige",
+   "text": "Finlands president Alexander Stubb säger att det med mycket stor sannolikhet var en rysk kryssningsrobot av typen Kh-101 som flygvapnet sköt ner på onsdagen. Stubb säger att den innehåller sprängämnen. Utredningen har hittills inte visat någon avsiktlig attack mot Finland. Professor Hans Liwång tror att ett tekniskt fel kan ha orsakat att roboten kom in över Finland."
+  },
+  {
+   "titel": "Finlands president: Nedskjutna föremålet troligen en rysk robot",
+   "quelle": "Dagens Nyheter",
+   "link": "https://www.dn.se/varlden/finlands-president-nedskjutna-foremalet-troligen-en-rysk-robot/",
+   "datum": "2026-12-25T03:34:00+00:00",
+   "thema": "Sverige",
+   "text": "Finlands president Alexander Stubb säger att föremålet som sköts ned i landet troligen var en rysk kryssningsrobot av typen KH-101 med sprängämnen. Det finska flygvapnet upptäckte farkosten vid östra gränsen, och ett jaktplan sköt ned den i Norra Österbotten. Stubb ser inga skäl att tro att den var avsiktligt riktad mot Finland. Utrikesministern har kallat upp den ryska ambassadören."
+  },
+  {
+   "titel": "Rysk robot sköts ned i Finland – knappt 30 mil från Umeå",
+   "quelle": "Dagens PS",
+   "link": "https://www.msn.com/sv-se/nyheter/other/rysk-robot-sk%C3%B6ts-ned-i-finland-knappt-30-mil-fr%C3%A5n-ume%C3%A5/ar-AA2kjYOB",
+   "datum": "2026-12-25T03:22:29+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Pony.ai och Uber vill sätta in över 2 000 robotaxibilar i fem europeiska städer",
+   "quelle": "e-cars.hu",
+   "link": "https://e-cars.hu/2026/12/25/robotaxi-berlin-verne-pony-ai-uber-2000/",
+   "datum": "2026-12-25T02:50:00+00:00",
+   "thema": "Självkörande",
+   "text": "Pony.ai och Uber planerar att sätta in fler än 2 000 robotaxibilar i fem europeiska städer. Nästa steg är Berlin, där den kroatiska företaget Verne ska börja testa i början av 2027 med Pony.ai:s självkörande system. Verne driver flottan och Uber fungerar som bokningskanal. Tillståndet från den tyska myndigheten KBA gäller vägtester på nivå fyra. I Zagreb har tjänsten startat."
+  },
+  {
+   "titel": "Stubb: Mycket sannolikt rysk kryssningsrobot",
+   "quelle": "TV4",
+   "link": "https://www.tv4.se/just-nu/7gFIDRY34jSgThvq0hMmbQ/stubb-mycket-sannolikt-rysk-kryssningsrobot",
+   "datum": "2026-12-25T02:46:00+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Mellandagsrea: Hälsa och hushåll",
+   "quelle": "Expressen",
+   "link": "https://www.expressen.se/ekonomi/tech/mellandagsrea-halsa-och-hushall/",
+   "datum": "2026-12-25T01:41:00+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
+   "titel": "Trump böjer sig för chiplagen – Kina hotar slå tillbaka",
+   "quelle": "Dagens PS",
+   "link": "https://www.msn.com/sv-se/nyheter/other/trump-b%C3%B6jer-sig-f%C3%B6r-chiplagen-kina-hotar-sl%C3%A5-tillbaka/ar-AA2kjQu5",
+   "datum": "2026-12-25T01:26:06+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Expert: Kunde ha skadat civila",
+   "quelle": "Yle",
+   "link": "https://yle.fi/a/7-10111021/64-3-316504",
+   "datum": "2026-12-25T01:19:00+00:00",
+   "thema": "Robotar",
+   "text": "Krigsanalytikern Emil Kastehelmi säger att roboten kunde ha orsakat mycket allvarliga skador för civila. Den ryska roboten var av modellen H-101, och en sådan typ har enligt Kastehelmi en stridsspets som väger hundratals kilogram. Utrikesministeriet har bett Rysslands ambassadör om information om händelsen. Då roboten flög över Finland skickades inget varningsmeddelande, eftersom myndigheterna bedömde att det inte behövdes."
+  },
+  {
+   "titel": "Dr. Ngo Di Lan: Vietnam kommer att få svårt att överträffa andra AI-makter om de följer i deras fotspår.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWXZncTFKS0VjNkNsWkQweWtmVFpmZWVmdlJJaGx6aGxqcElrckV2WVY0czNJbDl0dENvcm1xcXVfSkR5ZjRQYU5Pd2lMYUJGRUttS0JWUVpvS1RaQ3NOMFVRTXYtNEtPSFNIR1JqaXQ3Q1NZWlhQcFdqb1BmRGMzUHJuNWxaUkptQVJ3dGZLbGJFcVZYbndJSVViNUt0NkJHT3c?oc=5",
+   "datum": "2026-12-25T00:19:02+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Umeåforskaren vill ge folk AI-skam: ”Ger mindre miljöpåverkan”",
+   "quelle": "SVT",
+   "link": "https://www.svt.se/nyheter/lokalt/vasterbotten/umeaforskaren-vill-ge-folk-ai-skam-ger-mindre-miljopaverkan",
+   "datum": "2026-12-24T21:30:00+00:00",
+   "thema": "Datacenter",
+   "text": "Datavetaren Paul Townend i Umeå menar att folk använder AI och scrollar video för mycket. Enligt honom påverkar det miljön och elpriserna. En minut på Tiktok motsvarar enligt honom att köra 50 meter med elbil. Han varnar för att svenska datacenter inom några år förbrukar lika mycket el som kärnkraften producerar. Företagen håller sin förbrukning hemlig."
+  },
+  {
+   "titel": "Trump svänger om AI-chip – säger ja till skärpta regler för export till Kina",
+   "quelle": "HurBra.se",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LakhhT3VManhRRzQ5Z3dMSFRUd1oxN3VXMDdUQnp4eVBXTW5Yclo4ZE54TW1kUjN0R2RIUFVDXzNoSllMOC14SkNyb1o2cHY2TlB2bGw5MC1DaWtEOU9icFVPR1k?oc=5",
+   "datum": "2026-12-24T19:49:04+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Robotar lär sig av sina misstag i The Loop. Figure AI visar upp ny forskningsanläggning.",
+   "quelle": "Feber",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZOUcySU9UREMwYkNTM0ptNTN1NjNudHhzOTFNa0hWZkNpM3F6Sk9xZEhuVEdBcTVqb1owcE1TMllyTEFlTmt5OEdnWW1IOV9rT0prWk9ES2RRUjM3a1BKOHFMdEJxeTljQkdYdENVNWxuazFBNE0yVzYyNTI?oc=5",
+   "datum": "2026-12-24T18:08:58+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Kristersson: Vi står bakom Finland",
+   "quelle": "Norrländska Socialdemokraten",
+   "link": "https://www.nsd.se/nyheter/utrikes/finland/artikel/kristersson-vi-star-bakom-finland/l615wwej",
+   "datum": "2026-12-24T14:48:00+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Kristersson efter beskedet om rysk robot: ”Oroväckande”",
+   "quelle": "Nyheter24",
+   "link": "https://nyheter24.se/nyheter/utrikes/1541747-kristersson-vi-star-i-solidaritet-med-finland",
+   "datum": "2026-12-24T14:43:00+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Hochul undertecknar lag som kräver att hyperskaliga datacenter bidrar till lokalsamhället",
+   "quelle": "Unite.AI",
+   "link": "https://www.unite.ai/sv/hochul-signs-law-requiring-hyperscale-data-center-community-payments/",
+   "datum": "2026-12-24T12:18:00+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Handelskriget trappas upp – Trump ska skriva under chipstopp",
+   "quelle": "Dagens industri",
+   "link": "https://www.di.se/nyheter/handelskriget-trappas-upp-trump-ska-skriva-under-chipstopp/",
+   "datum": "2026-12-24T11:15:00+00:00",
+   "thema": "Handel",
+   "text": "USA:s president Donald Trump säger till NBC News att han kommer att underteckna en ny lag som skärper exportrestriktionerna för mikrochip. Han säger att han inte kommer att lägga in något veto och att underskriften sker snart. Syftet med restriktionerna är att hindra chip från att nå Kina. Lagen godkändes nyligen av båda kamrarna i den amerikanska kongressen. Trump har tidigare kritiserat förslaget."
+  },
+  {
+   "titel": "AI:s överraskande elbehov.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90NG96ZElZVVRUSE9QenhHcWFFcE5WRzdwYTlja2Y1MktmSjh6SjdWTERSV0FMT3NiZXEtTHV1bURxQXhyQnpkZDdoa1pJWWZnN3c3N2RHOFpGMTcwS2JJZmJhVXA?oc=5",
+   "datum": "2026-12-24T10:45:42+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Teknologisk självförsörjning förbättrar förmågan att bekämpa terrorism.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZDBuUUd3VWFuWWcwVS15V25zRmxPUW9GRWJBaGY0am1VVjMzdUNPejhwbWtYMzN0NVN1bHF0bnpEcDltYVA5TS1ZRVFXaHRFWnRBN01RckVLdE9NbTd0bFVTZjBaY29nRWNCempNdVhhRDdEcU9YOHpTbTRUeHZOcjhpN3NvLXk4?oc=5",
+   "datum": "2026-12-24T10:38:36+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Trump ska godkänna lag om chiprestriktioner",
+   "quelle": "Svenska Dagbladet",
+   "link": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81518",
+   "datum": "2026-12-24T10:12:00+00:00",
+   "thema": "Handel",
+   "text": "Donald Trump säger att han kommer att underteckna en ny lag om skärpta exportrestriktioner för mikrochip. Lagen godkändes tidigare i veckan av båda kamrarna i USA:s kongress. Trump har tidigare kritiserat förslaget och menat att det kan orsaka en hel del problem samt leda till ett storskaligt handelskrig. Trump sa detta till NBC News."
+  },
+  {
+   "titel": "Trump: Ska godkänna chiprestriktioner",
+   "quelle": "TV4",
+   "link": "https://www.tv4.se/artikel/tt-261224-usachipexport1-4ca04523/trump-ska-godkanna-chiprestriktioner",
+   "datum": "2026-12-24T10:04:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "CMES Robotics planerar konvertibel finansiering på 10 miljarder won för robotinköp",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzExcWgxV1RBeDZBLXlBSFlybC1MQlBGOU9lTkNZcnowN1N4QzR5U1J4V2dWREJoMzRzOUFta0hvRTFDX3hWNzJta2hoQ1B4R3gtSlRsOVhJcjhyYkxBVzVxMEx4dS0tVE9SSDhfTWw5SlA0RVVSakhyc3RVSC1fRWxZeW5lV1hBemVtUUtPeVhjSHJyc002T0ZnZnZsQUFt?oc=5",
+   "datum": "2026-12-24T08:53:02+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Vad är speciellt med den första AI-roboten \"kvinnliga polisen\" i Ninh Binh?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbUV3SWF4dW5NaW5QQVNFTndRZnJGRnJqeG5ycGlJLW9ETF9ROXhNd0lQb1JKbzRLdElpQzFnbFNaeFRNRjhzbzhFeWVCMHUyRW02SVNJYWtVSzdISlZWZGRCWGswVy01Uy1PbUtoTUR4WjMtOFhYblVYUkd3cFJ4NDhmMXpGRERWOEE?oc=5",
+   "datum": "2026-12-24T07:13:28+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "AI, datacenter, energi: Att låsa upp flaskhalsarna för tvåsiffrig industriell tillväxt.",
@@ -21,6 +239,34 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXRwNnNLcGZoTW8ySnI0bW5RcEM4UExlOHB6RmtvRTRIYURpajhhMjJxa3NPQXVkeTJKb3otZGlSQXVyTFNQMlFfUmZjck05bmppUDhpNDBqMkV3MXo4MkRyRWZxd2pidVliZGZzLTM3cFR6eG8zMzVEXzVzcXhXT2JwcUpGN08wbWIwUWNYTmR0T0hWMDZVeW1MbThGZXpTNDR0VGYzOXdHbzFP?oc=5",
    "datum": "2026-12-24T07:00:45+00:00",
    "thema": "Datacenter"
+  },
+  {
+   "titel": "Stubb: Nedskjutna farkosten var rysk kryssningsrobot",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjJVcHFDN1hwTFV5am9MR0RoLTVTdTVoZW9WSEFoNFp2RXNUek8wbE40MDZodmpQdTFHUXhDaHBJZGpsVWhqNVpGRXdfa3lZUmZYb1dBZlQ1a3RLWVFQQ2V1TERRcV9TM3BRc0JxYnFXWG1zNy1Xak5tUnZSRjNuUmY1aVI0MUtDeXh4SUJTMFpzZm93R0ZkQTEzdkdYZ2Q3ZkdwTVZ4VzNFUE9HZ0hLLUpQWmlTQQ?oc=5",
+   "datum": "2026-12-24T06:48:45+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Elon Musks SpaceX får grönt ljus att placera 1 miljon AI-datacenter i rymden – om fysiken tillåter",
+   "quelle": "Dagens.se",
+   "link": "https://www.msn.com/sv-se/vetenskap/allm%C3%A4nt/elon-musks-spacex-f%C3%A5r-gr%C3%B6nt-ljus-att-placera-1-miljon-ai-datacenter-i-rymden-om-fysiken-till%C3%A5ter/ar-AA2kgIGp",
+   "datum": "2026-12-24T06:34:54+00:00",
+   "thema": "Datacenter"
+  },
+  {
+   "titel": "Skarpladdade robotar på försvarsövning",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDc2TjVaUF9Nbk1tdW5KVnJRamdfVGN5RWhRNWd5cHZsVmU5aTJyZy0wbVUyaVY0RG91ZVhwaXkyVlN5dmd2ZzJqYVMtWV9MNEM2Ukd4YTVEODBqd0xmTHR0aFpaZ190ODc3YXVYUHN5d1V6X21CSjkwTDRtTExWMXk0U2FsR29uczJfUkJlai0?oc=5",
+   "datum": "2026-12-24T05:54:45+00:00",
+   "thema": "Robotar"
+  },
+  {
+   "titel": "Amerikanska kongressen antar lag för att strama åt exporten av AI-chip: Starka reaktioner från olika partier.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3d0NVQzeW9tU1VGLWlCVE82TmtXMkk2c2NqYS1naVhyQ21pVjR0U3NCeDgxeDluYTR1alY4eTRaR2pHenVtbV9TQWV1MzAzTDY0UC1XQ2k0NkNNeDhzbGV5Y0Z3a1M5Q2JGN2RKbHdBWllFUlJhM0xrcDVUVnZ5cGRacmVBLVJ0OVRWSjJncEw5WFVBNTVSMHd6Um1rTjlaWFNSWFBrbw?oc=5",
+   "datum": "2026-12-24T04:57:25+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Tesla-robotaxi kördes med ett saknat bakhjul i Miami",
@@ -37,20 +283,6 @@
    "datum": "2026-12-24T04:02:00+00:00",
    "thema": "Datacenter",
    "text": "Företaget Panthalassa vill bygga flytande datacenter som drivs av vågenergi och kyls med havsvatten. Enligt bolaget ska en pilotenhet, Ocean-3, lanseras i Stilla havet i januari efter provkörningar nära Seattle, där den gav 30 kW. Bolaget hoppas kunna installera tusentals enheter på södra halvklotet. Experter menar att havsbaserade datacenter kan hota valar och fåglar, beroende på plats."
-  },
-  {
-   "titel": "Hanoi kopplar samman AI, data och energi för industriell tillväxt.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXy1BWUFMMHlCSUtlLVBkYUNBN2YtdHNqT2Q2MS1yNHNJbktEc2tybGhRNVBYWWJZYkQzNmU0al9kSm1PZG50M1dzY1c2anB2SWJJc3BVVEpfczdzQXN1eGNHWGNXVC1xeWo5M1Q3RFc3QUJNdXNuT3NJMXhfdzIxRjl5S2steXZ2eVFkU0tyTGczM3VUZlBzSg?oc=5",
-   "datum": "2026-12-24T03:42:06+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Investeringar i AI-datacenter:",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5a0ZFUjMwVHJqVjIwNW1MXy1taHBmQnplY0VWd0tXdW1taE1fOG85VzRpTUFKVEFzaF82c1dfbkRGbHBrMC15VzNCZVR2NGl3eXJtNHdSdkdaYkQ5R1hXcDluRQ?oc=5",
-   "datum": "2026-12-24T03:05:08+00:00",
-   "thema": "Datacenter"
   },
   {
    "titel": "Tesla Cybercab-ägare kan köra bilen med en joystick på skärmen",
@@ -76,25 +308,11 @@
    "thema": "Sverige"
   },
   {
-   "titel": "Robotar lär sig av sina misstag i The Loop. Figure AI visar upp ny forskningsanläggning.",
-   "quelle": "Feber",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZOUcySU9UREMwYkNTM0ptNTN1NjNudHhzOTFNa0hWZkNpM3F6Sk9xZEhuVEdBcTVqb1owcE1TMllyTEFlTmt5OEdnWW1IOV9rT0prWk9ES2RRUjM3a1BKOHFMdEJxeTljQkdYdENVNWxuazFBNE0yVzYyNTI?oc=5",
-   "datum": "2026-12-23T19:20:14+00:00",
-   "thema": "Robotar"
-  },
-  {
    "titel": "ASML vill bedriva lobbyarbete för service av chiputrustning i Kina enligt MATCH Act",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS0s3aUZRSnFRQmVnUnM1UWpkQ1BYUXJab2NpaEJmUWt4bUloV3BNR0NuSDBteUpEY2JNV0ZiZ2V6a2dBXzQ2QlpHNWJicFpUdWFFYW1fUHk3WXVjWk5sTXRhVDEyN1FCYlpORHFzRnphMS1ZNnNIQmFtYXQyNTVUMWxXU204b1UwY25kaTViRlE?oc=5",
    "datum": "2026-12-23T17:08:01+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Bravida tar miljardorder för datacenter",
-   "quelle": "EFN",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zYzVqaEpRQUUyRUw2ZVM1eEJ5cldmZHgzM19HMlFpWHEwLWZfMHZYbnhIZ2x3UW5vV0V3aEZiSVRGek9qN3JpOXlMUG54LVczLU1YVWNfaWxuZGxyTmd2cUxaOGU?oc=5",
-   "datum": "2026-12-23T16:41:17+00:00",
-   "thema": "Sverige"
   },
   {
    "titel": "Med AI-boomen kan datacenter förbruka 950 miljarder kWh el globalt år 2030.",
@@ -118,6 +336,13 @@
    "thema": "Sverige"
   },
   {
+   "titel": "AI-infrastruktur blir ett nytt kriterium för industriparker.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSVFwRlhqQ0JuUjJocjgwcklCZlFtZWlZRzItRU8tdGh6NkZrOFZGcW9POHlJQWNHcWlxZDVsNm5MLVYyQmtyOWoySUdoV1FJZ2Y5WjRwR3lxMnFsd0hINGpXQjkwblp5WGlqX1d1THYzWHJtbVl1UTIwRHcwdUkzQg?oc=5",
+   "datum": "2026-12-23T15:05:14+00:00",
+   "thema": "Datacenter"
+  },
+  {
    "titel": "Den glödande huden hjälper till att spåra den mjuka robotens rörelser.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM05ETFhReGVwTmNDeGdXSnh1UGFwaWpvZXRNYWp2Ykx6NG5GN1UtR3BNZFFMV2JQN3NCck1kcnM2V21DbW1ueFNTanZuSlFGQU11RDNFX1g2Q21wU3A5Z3RJeWpOdF9sVGhrXy1NWHZMZEV5c3hzOGx0Z2ZXY1NUZmozaTM?oc=5",
@@ -139,23 +364,16 @@
    "thema": "Datacenter"
   },
   {
-   "titel": "Investeringar i AI-infrastruktur: Oro över finansieringsbrist och överkapacitet.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFd5NHFlVi1kVEVJeERvdG8yY0pIaVJiVW1nVHhMWjNmRG53QXJ3QnNOeDJPSDlOM1RzaVJ3VFdFWUh4Q2hMRE5oZnRmQk9NWWJENnVXLVlHdnVJSnNXSlpFZm5kMVI1ZDNnbkhhdmVkMzVIWHgyWHd0bWJWMmJhOA?oc=5",
-   "datum": "2026-12-23T14:04:07+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Dessa \"AI-fabriker\" öppnar upp nya möjligheter för Vietnams digitala ekonomi.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnZGMGtXU1JPdGYxSms3bU5VRkdCTllXMnJMUDVuelF1bTZhN3lYMGJrQ1hoR3RXUm5JWFBSYzlRZlJQbGdBa3FoT0R6WGtxbFQ4SjNSYWpIeE94X2lzRVJPWl9ldTlYT1J5MC0wZHcwZFE5d2o5RklGSG9MUHRiTVhHNDliajk1UE5B?oc=5",
-   "datum": "2026-12-23T13:34:32+00:00",
-   "thema": "Datacenter"
+   "titel": "BionIT Labs tar in 6,7 miljoner euro genom en SAFE-finansiering i serie A för att utveckla robothänder",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYTBnd0FtUnVRVlBjWDEzRGNZcGZxMklIcGRqYk5abm42ZmFrcXdzVndkN242RGdPMHlLVk5lSEliS1c1eklHSnU4V3VjZWUwWDJKWjlaSmpqLXA2dWhZaGJYemR4YlQtMDlrZEVPNDRXbUtqOWNDSVBGbkhOMWgybHVTLUNNZmp4RlVrSVJ6VnI?oc=5",
+   "datum": "2026-12-23T13:22:03+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Självkörande bilar ska göra trafiken säkrare – men nu har forskare upptäckt ett problem",
    "quelle": "Dagens.se",
-   "link": "https://www.msn.com/sv-se/nyheter/other/sj%C3%A4lvk%C3%B6rande-bilar-ska-g%C3%B6ra-trafiken-s%C3%A4krare-men-nu-har-forskare-uppt%C3%A4ckt-ett-problem/ar-AA2kdn79",
+   "link": "https://www.msn.com/sv-se/motor/allm%C3%A4nt/sj%C3%A4lvk%C3%B6rande-bilar-ska-g%C3%B6ra-trafiken-s%C3%A4krare-men-nu-har-forskare-uppt%C3%A4ckt-ett-problem/ar-AA2kdn79",
    "datum": "2026-12-23T12:34:54+00:00",
    "thema": "Självkörande"
   },
@@ -164,6 +382,20 @@
    "quelle": "Computer Sweden",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEU3V25LbWxwMW9qZ1Rwc3Q2bUNBQmVJTlVFU1ZJZFptRU5lRll1bXhMYjZpY2gtVTFYNUZXZFJQUDh6ZGJ2Yzd2T1Q3NWtyYnpLbGxmQk16UGdYbm5lSTdXN2RmOFFYQ0pwQW1uMEZ6NUEtY2lvZnd5VW5CbnpReUhmanJGcmFSNjNGbTB4VnFMVEI4OVg4dGpWdW0zakRwckRLYklB?oc=5",
    "datum": "2026-12-23T11:49:01+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "McKinsey drar i bromsen – anställda använder AI för mycket",
+   "quelle": "Computer Sweden",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMkpiaWNXbk02M0V0R0tYMUVxejhhMmp1a0VRTjVnT0M1VllOdVpnNHBKUzh0V2hmWXZKVy1ycV8xMzZzM3VHUDkyd0xnUTRvdmZTNVJQNmhrb3RzczVtdEZJUEJIeVgwWkRzdEV6Zi1sMWR1dTk2OXFUYThsNFlONl9PaE9MWGVVMDBsMFV3TkxXQWNiZ3cyeFRwdGVXUy0tb1QxUU9B?oc=5",
+   "datum": "2026-12-23T11:47:59+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Googles AI-sök har lett till färre besökare på länkade sajter",
+   "quelle": "Computer Sweden",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYUtET2NDTE1hNXJPM0Fhd0NQb0IyUUhabm56Z1B3dVZGZVc3UEhoTjhldmFaeHBKT1VyRWcxX3dRV2g2NVNCbjdNNkFycHRDelZ0Mm04bEp2Tk04QkcySlpxR0ZidksyYjlzTk1qZVd6OEJjOFNJYVRKTjFkdlktMmxtYnMzUFVtSWpHZUVOWTBIMGhJX2FZa1JLRnlueVBZVC1zNV9mVHczNTRi?oc=5",
+   "datum": "2026-12-23T11:44:00+00:00",
    "thema": "Sverige"
   },
   {
@@ -194,6 +426,13 @@
    "datum": "2026-12-23T06:42:00+00:00",
    "thema": "Sverige",
    "text": "I en krönika i Expressen argumenterar ledarredaktionen för att Sverige bör bygga fler datacenter. Enligt texten har landet billig el och ett kallt klimat. Krönikan kritiserar DN:s chefredaktör Peter Wolodarski, som enligt texten förfasat sig över att Sverige blir en digital koloni. Författaren menar att staten bör kräva att AI-bolag ger svenska kunder tillgång till de smartaste modellerna."
+  },
+  {
+   "titel": "Spacex kan köpa Nvidia-chip för 250 miljarder dollar",
+   "quelle": "Affärsvärlden",
+   "link": "https://www.affarsvarlden.se/artikel/spacex-kan-kopa-nvidia-chip-for-250-miljarder-dollar",
+   "datum": "2026-12-23T04:57:00+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Insändare. Ta kontroll över AI-utvecklingen innan det är för sent",
@@ -264,20 +503,6 @@
    "text": "Bravida får hela byggentreprenaden för atNorths nya datacenter i Kista, ett uppdrag värt drygt 1,8 miljarder kronor. Det är andra gången på mindre än ett halvår som atNorth ger bolaget ett miljarduppdrag, efter avtalet om ett datacenter i finska Kouvola i juli. Bravida räknar in ordern i orderingången för fjärde kvartalet 2026."
   },
   {
-   "titel": "Läkaren väljer bort AI: ”Man minns sämre”",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://www.svd.se/a/GPQw8V/ai-i-sjukvarden-okar-lakare-oroas-for-kompetens-och-patientsakerhet",
-   "datum": "2026-12-22T20:25:00+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "Här är jobben som löper minst risk för att ersättas av AI",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmc0cEpZZWdVMHZHaE9CLWRSTV9RTUh1RUstcnpzclFubTZUb1pWSTlYWlhWTjJWbHVtZnNyTENyUHFVQmlYWkxQZmlSY2ZrWkNIc3FpTWVRdERDbkFRaGJkUVd3QmUxNFFQZzRGb2hFLUxUMmFpS1dGX3pGMEowSUJzVHNEU0VLYU5Kc0lOT21nOE1mTFFDUTlST3hGRzFsWDdmcThZekUyX2hMcU13cVRMbFY1dFk?oc=5",
-   "datum": "2026-12-22T18:44:34+00:00",
-   "thema": "Sverige"
-  },
-  {
    "titel": "Figure öppnar laboratorium med 400 robotar för förstärkningsinlärning i verkliga miljöer",
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjNRTzFyWkhhY2E1cUVJSmVES3h0WmNEN0FxVFh0Sk9WSXYySjd6b2Q1SHp4eHBnUjhMR3RuemplaV9PTUZteXk5Z0Zzb0RqNV9DNXd2a1REMzN3QWNEVjRUd2I3SmxoZEVOWUpaeVpWY19rZzZtZDhHUmlaNzNBSTRCRjR5a0RFVDNRdWFHY2xwYk0?oc=5",
@@ -336,18 +561,32 @@
    "thema": "Sverige"
   },
   {
-   "titel": "Sviten bruten – nya chiplagen sänkte Wall Street",
-   "quelle": "Omni",
-   "link": "https://www.msn.com/sv-se/nyheter/other/nya-chipexportlagen-s%C3%A4nkte-wall-street-ai-j%C3%A4ttar-f%C3%B6ll/ar-AA2k5Y6b",
-   "datum": "2026-12-22T13:03:46+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Anthropic släpper nya AI-modeller – bättre 3d-stöd bland nyheterna",
    "quelle": "Computer Sweden",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeXp5alBFR2FDbDhWOFkzZzZoX0hxZU5QTjhRSGpFNHRrdXBjLVozbEt1aWdfVzBkMjZhU3dnT2o3WFhpSFZib0dTazVwWEVwcmgxYm5fX21RM1MwdEpCQm92QnRFOTJsVGpxNW1YS05UX1ZSMW5GaTNoaFk2S0ZMWi16Vk5VREpfb0NJUFZWdjJmRi11TjY5dGp2SWRCXzUxNjJvZjY1S3ZxOWRfLXJxSg?oc=5",
    "datum": "2026-12-22T12:27:55+00:00",
    "thema": "Sverige"
+  },
+  {
+   "titel": "Open AI ger vissa företag tillgång till osläppta AI-modeller",
+   "quelle": "Computer Sweden",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY0MySGVRZTk2QlUyVVdsRE1RYk9hcWRjSkk4RkgzRVZINk9Jd1ljbXdXQVNtS3lIMzZPbUNaUW15R1NtUjN2b2dwdTdQUTFhSTZoVGU0cm1SU3JBUWt5ZG9pVXFURjdJbUZDNWp0NXNEcnhUbjFBNUk2M1hNMjJzbnc1bndGYUFJUVd4YlU4NGZQUTRQLU96YmxpUVRKRkdPOVl4OW5rMDE1aUk?oc=5",
+   "datum": "2026-12-22T12:27:53+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "Meta gör det möjligt för Muse att samarbeta med andra AI-agenter",
+   "quelle": "Computer Sweden",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmpvOWJlODRCUFdIc2hYZVpfVVJHTXM2UjNfRV8yVW5ja212VURELXl1Y0ZZVjRaOGpDeFlPZ2tTMXZyaUhialZvZk10MGJ2TFBHWlBBN0xaOE9nMlB6TTRJUXlSR0EydEdBd1VXRm9oM21uVnlDVHZUN2VhME5ZT3JpOW8zMlZ6SkFHdlFKaXppZ3FjR1Rnc1JpbWYzRlRVdFZlQjMySExjZVllMkhRZg?oc=5",
+   "datum": "2026-12-22T12:11:40+00:00",
+   "thema": "Sverige"
+  },
+  {
+   "titel": "En gemensam digital plattform för STEM-lärande och robottävlingar.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ3BlSTVQcEw4cHoyNWxHemxsLWxKcW5oZVRlTGZGa1owQ1cxdUxSem1heGhnZnFWTlNNWDROSU80WlB2YXNrV01rTFpfVTUtaHZWTFN5NVRHY0dBVVYyZS1PUUppVWtRYm5ZdGU0c1h5eUVXUE9xcU1Fd09UQ3ZYMG1Bdw?oc=5",
+   "datum": "2026-12-22T11:10:52+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Prefabricerade moduler kortar installationstiden för AI-datacenter",
@@ -400,10 +639,10 @@
    "text": "Den amerikanska startupen Lyten har skrivit under ett köpeavtal för tillgångarna efter Northvolt Drei, den planerade batterifabriken i norra Tyskland. Enligt Lyten ska platsen i stället bli en industriell hubb med ett datacenter för AI-tjänster. Batteritillverkning utesluts inte, men datacentret beräknas ge 50 till 100 arbetstillfällen. Tidigare har bolaget talat om cirka 1 000 jobb vid batteriproduktion."
   },
   {
-   "titel": "Oracles datacentersatsning sårbar för OpenAI:s finansiering - WSJ",
-   "quelle": "Affärsvärlden",
-   "link": "https://www.affarsvarlden.se/borsnyheter/oracles-datacentersatsning-sarbar-for-openai-s-finansiering-wsj",
-   "datum": "2026-12-22T03:36:00+00:00",
+   "titel": "Nu får vi datacenter istället för grönt stål",
+   "quelle": "Aftonbladet",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaWJqeFZiX3pCZi1jTjZKZk0xZTdhMDRnMlctNE5oYWJsVEJRVmF0V2w2dnhyRzl0blc5SzMwcURtMl9JMDhfOG0zR2NoREc5akF2U0d1ZExIYUtVUVpCc1pRcGhRVzhFV1Fhb3NjTUJ2SVp2VUc1ZU8tbjAtX0oteS10TVE3MXI3MjNyR0QzU0xzUUd4TUdCbXM1ZkI?oc=5",
+   "datum": "2026-12-22T03:30:00+00:00",
    "thema": "Datacenter"
   },
   {
@@ -421,6 +660,13 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "Robotgräsklippare krånglar - kräver dyrt verkstadsbesök",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdkkxclpqTVl2aEZRYnpkSEFhZHRkOHFCam5ScVkzeGFhM0M3MS1hM1hCSVZTczhFSVJyM2RUVHFFNkh0dlpram1QSThFQ0hpQ3FWQWJrbXZTTVJBTGt6OEpaUkxzUDUyTXJreVVueVNNVkdQV3B4dm1USndqS0hxWU9OaWtaX3hhMUlfWnJreTE4RnZUWS0yRjlEakcwUWoyYU1FbHYwRFowTDFNX1lXNWw3cVZDdnE2?oc=5",
+   "datum": "2026-12-22T00:49:59+00:00",
+   "thema": "Omsorg och hem"
+  },
+  {
    "titel": "Robotar visar upp sina kalligrafi- och kaffekokningsfärdigheter.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EdzNjNV9KTmEyT2ZPZ1hkaDRBUnBTMnJVUkJjb3dBZWU0YWp2SS14NlJlX1JLY2JNdGRwSjNlX0R0VlpPMG9lemY1RGRqS2hkT1hkWVUwQ2xsSjloYnpJaU5HWVNMa0xNYUk3bHZpMW9adw?oc=5",
@@ -433,7 +679,7 @@
    "link": "https://www.nyteknik.se/tech/open-ai-lanserar-nytt-program-utvalda-partner-far-avancerade-modeller/4524908",
    "datum": "2026-12-21T23:31:00+00:00",
    "thema": "Omsorg och hem",
-   "text": "Open AI har lanserat programmet Voyager med nya, mer avancerade AI-modeller, men bara för ett utvalt antal samarbetspartner. Enligt bolaget vill man begränsa åtkomsten för att kunna erbjuda tillräckligt stöd och datorkraft. Programmet kan även ge tillgång till modeller som ännu är under utveckling. Konkurrenten Anthropic har enligt artikeln gjort likadant med sina mest avancerade Mythos-modeller."
+   "text": "Open AI har lanserat programmet Voyager med nya och mer avancerade AI-modeller. Programmet släpptes på måndagen och är inte öppet för allmänheten, utan bara för ett fåtal samarbetspartner. Enligt bolaget vill man hålla det selektivt för att kunna erbjuda tillräckligt stöd och datorkraft. Det kan också ge tillgång till modeller som ännu är under utveckling."
   },
   {
    "titel": "Lyssna inte på sirensången från AI-företagen",
@@ -511,11 +757,25 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "EU stöder gemensamma köp av robotar och sjöminor",
+   "quelle": "Nordic Defence Sector",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVE9Wc05qdnV1Nl9FaHZsT05Gd1pHZjd3djdxRzl5c0xiYVhfMHJDWnh6NklzQnNxWG0zSW13SWEySklhc3FGRkpWdGVVZDNfTUFmMWVmcEQwQnZmazdvTXR0MFMxaUM1alg3a3JDc3MySmhuZVVwTUJjZk1wZG5xZzZZd1U0U1JoOVhtOXo1UDF5UnZyOUFIM0RIQU02M0k?oc=5",
+   "datum": "2026-12-21T13:21:15+00:00",
+   "thema": "Sverige"
+  },
+  {
    "titel": "Youtuber utmanar kinesiska robotar i sport och förlorar de flesta grenarna",
    "quelle": "https://www.notebookcheck.se/Baerbara-datorer-laptops-tester-och-nyheter.69180.0",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYUFHUERQZlBCRG4zdlJZSDM1Vmt0QVdodTZEeUhUVld2Vi13ZFFRaFFiRzU5bnB2bE5La0xTQmV2NDNDUmNTeGltTUUzcE5MZHNIR1dCOGxpdXVqT205NGZCd1dNWXhDcmFreklyLWdSeDJZVV9JMHBiT21icHYzTUdFVUl6RnpjbkRmWHVzTFVMUmItZDJobXV6T1B4eDIwM3NrQTNyd3JrcEJPQXpvWHI3cHI5cDNYWHN3?oc=5",
    "datum": "2026-12-21T12:45:00+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Neubility sätter 50 Neubi-budrobotar på fyra amerikanska campus, en koreansk premiär",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTEVMRlpEejFoWHBhdWtiMVlneHY4SnNZRzA0a050Q1FuVUtsRnMySUlEb2k2dS1kMjRPaUNVaFJaeWJFTF9OWnF1S1NLUklobGliZUx2dm1mQzRqODhYYWtxNVRkcGlSakYtcjgxUFFuVlhoNnlJeVpTY0dsV19NNGtEbGFFRzVNdUxvRnpzdEZHN3h3YXFJZTM5OElKdGpqMFg1cTZlVnQzelBJN2ZfTjVIbTl3LUVWS2lWV0piT2VNZw?oc=5",
+   "datum": "2026-12-21T11:17:38+00:00",
+   "thema": "Sverige"
   },
   {
    "titel": "USA vill installera \"självlåsande brytare\" i AI-chip; Nvidia och experter utfärdar varningar.",
@@ -525,11 +785,11 @@
    "thema": "Handel"
   },
   {
-   "titel": "Nordkorea har avfyrat nya robotar",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWFNhblN1TmhkWmlucUVsMzFPNk9ISGhESzRpVll6UEVfeDFpX2hpNWowNTVidmJTaUpadnpkai1lWDB6Wk1pMDRoMmJVMmtXazFxSnhpaXl2cGhHQjNyLU1JanFmT0Rhdk1Zc205SHZCVE5JWWJ4SnFHVFdMYWlPak4tOW9Zc2RvVXc?oc=5",
-   "datum": "2026-12-21T10:56:02+00:00",
-   "thema": "Robotar"
+   "titel": "Parallax satsar på metall-3D-utskrift för gasturbiner som ska försörja AI-datacenter med el",
+   "quelle": "3Druck.com",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEVOYVljd3I4T0Ryd01IR0pocVgtRldBNGxuTlNoN3ViVTZHdDdiaU05R0JXczVtb0U4ajdMd0dZV3phRTkyZ2dvTmlyYlZnb21BeHNOcEFHTjQ2Z0J1UUE4U3ZzOWZEZjBIYkhQZmdJaU8zck1CblEwcnlQSUU4YjlvdWwwMi1Qd2xFeHRORklRdmZDLUtQV2tIMVNVckNva2JFeURZOTNONzFtWnh2c21lLXdQR0RZMlFxdXhOSUktdDlVWnd0NWpFQ1V6aTVJY3dPaQ?oc=5",
+   "datum": "2026-12-21T10:46:21+00:00",
+   "thema": "Datacenter"
   },
   {
    "titel": "Northvolts tyska batterifabrik kan bli AI-datacenter",
@@ -539,11 +799,25 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "Ny forskning: Förare tar större risker mot självkörande bilar",
+   "quelle": "TRANSPORTochLOGISTIK.se",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbkhUMFYwdkJfNENUNG1Mc2V1alVNVURvLUoxblRvbjFHdG1YVTNLRF9jTE8xa1RUd2hxYWd3V1hlQjN3czlVc3lTRlpMbGVpRndKUEx5bFF1NmdUWFZTU0JFd1JCcUFTbW9MdE53OFJHN0V6VEVoeGljQkVucms5QTFiTElMZFJzaWJiWG1xbi0xUndpRWhiRXRVOWVnSHQtR1dUaHdPa2dCTjRDUFg5Yg?oc=5",
+   "datum": "2026-12-21T10:21:23+00:00",
+   "thema": "Självkörande"
+  },
+  {
    "titel": "Video: Krimbron träffad igen – Ryssland rapporterar över 200 drönare och robotar",
    "quelle": "Dagens.se",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXVpNk9uV1IwbzhRMU9NT3Z1ZHl6VGpjdkdaWWpwUXdrYWtxdTZxR0JKc2NEZDNVazZmWjVsMUxEeTV6bGtXQlZOY3pYejVWbGRVX2kwVWdjSVZCMDVGRUVkNHAteTBwdDdNV3pkdTNYMExhY1JURFA5cDVHM1BrQ2toeHJMNmdRX0F6cXNwdnRCT0llYjkycnRoSXhqZGdBZHc2eUNlYw?oc=5",
    "datum": "2026-12-21T10:08:19+00:00",
    "thema": "Robotar"
+  },
+  {
+   "titel": "Open AI stoppade experiment – AI:n började prioritera egna mål",
+   "quelle": "Computer Sweden",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmlDT1RJUmp4NU1vTWNoa01Pa09lMUIzWnhzaUdlRkJvaXV2bWJJYmt5NUNCN1l2Q3JUMXZWVDR3enlWZ3d4QU1QLXlYaVllRUdLS05tZU9fTlhjOXBCV0hzMzVUWl92aXFZdzByaFdGTlJqQnV0Z2hZWDM4b0Iza05nOW85ZzBTTGhqdjBqS1ZuTTJqMEZSNWRRU281OFBFS0FFMEJsV0U3Zw?oc=5",
+   "datum": "2026-12-21T09:40:16+00:00",
+   "thema": "Sverige"
   },
   {
    "titel": "Lyten vill bygga ännu ett datacenter på tidigare Northvolt-tomt",
@@ -561,7 +835,7 @@
   },
   {
    "titel": "Kina svarar på skärpta USA-regler för chipexport",
-   "quelle": "Dagens industri",
+   "quelle": "DI",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZldWT0h2SE5VTGNEQUVWWG5DdlVPU0JvTFFTVmRCM3FQRDhWX3ItTlFUOFZrVnpneDNQQnRWSUp6S0U0M0cwbmtuT01qVzFySDIxVXRyOHFFV1ZMcDFMaG0tZW5uS1dwd0gxUDRwWTNSUzVvVlluVlNhenc?oc=5",
    "datum": "2026-12-21T09:31:43+00:00",
    "thema": "Handel"
@@ -581,11 +855,18 @@
    "thema": "Handel"
   },
   {
-   "titel": "DN Direkt – Kontroversiellt med Lytens AI-datacenter i Tyskland",
-   "quelle": "Dagens Nyheter",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2ZWLWozQWVaMjhicnVMWUNwWkRxZV84QWVRR2JJZVduX1Y0bFNUX3I3ZnktZVBpZE5DWW5yaS1KQ0dFZU5TZjk4TEJNYi0xQnkyMXRQbHZlcGhVZzdRTm1ZczNrSG5ESmtVM1JqVDFRczcxSk9DUFBPSHFUa18ycDZwelE0UHJqb3kyZmtLc2hFUQ?oc=5",
-   "datum": "2026-12-21T08:57:32+00:00",
-   "thema": "Datacenter"
+   "titel": "Senaten godkänner skärpta exportkontroller för chip till Kina",
+   "quelle": "https://morgonbladet.se/",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlN4clQ0RlJWQkZpYlhiSzg4TnpRa1FSMHJPSEdLRDlTcTczY1NVdHhXLWZHbGJnUzREWkdHNGY0ZjVndmRWeEQtVUdUeTVwaGR2RmVDMzZza08tazRZVU1mS3hqejlwRWFTWUllZ3FSRXo1bDRRUWVMUFJ5Qk9mQVVXTlJmVjlRSndnTmtWRDhZXzF6UVlZbg?oc=5",
+   "datum": "2026-12-21T08:37:06+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Robotar serverar kunder på kaféer.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qMXlmc1REYTE1VmpzZjRkdktkRDBZbVVnZUdPV2xzeVhDZXM1X1gwU0lwU3ZWSFRkVVc4OEUtUUdlMkVhRlM2OHNkQ3FFazgzT2pZTUJsOXVzV2x1OE9UajhuQW1oZw?oc=5",
+   "datum": "2026-12-21T08:31:15+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Nu ska maten levereras av robotar – “Först i Sverige”",
@@ -599,8 +880,7 @@
    "quelle": "Omni",
    "link": "https://omni.se/over-800-dataintrang-anmalda-pa-en-manad-svart-att-se-annan-forklaring-an-ai/a/0v40MM",
    "datum": "2026-12-21T07:47:00+00:00",
-   "thema": "Omsorg och hem",
-   "text": "Integritetsskyddsmyndigheten har fått 802 anmälningar om dataintrång under en månad, enligt Aftonbladet. Under hela första halvåret anmäldes 343 intrång. Avdelningschefen Malin Blixt menar, enligt uppgifterna, att AI används för att hitta sårbarheter i system. Riksbanken, Svenska kraftnät och Arbetsförmedlingen har anmält incidenter. Svensk Handels säkerhetschef Nina Jelver säger att detaljhandeln skärper kraven på leverantörer."
+   "thema": "Omsorg och hem"
   },
   {
    "titel": "Ryobi hakar på trenden med slinglösa robotklippare",
@@ -608,27 +888,6 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jQlRJdjE3eWZxYVA2WVNOaFA4WTlHd3BoODR6NkZxaG55N2x6TG9sWHFkb04wX2ZSUVVmeDlZZndRNDdmdGl3YVRNaExqUGd0OFlmZko4cEdxU2RGM2tJaWhqOF9DSTZESmtMUA?oc=5",
    "datum": "2026-12-21T07:26:01+00:00",
    "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Datacenter vill bygga egen kärnkraft – planerar 24 reaktorer",
-   "quelle": "DagensNaringsliv.se",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX21DRnRYS1pjdnhKSGNrWHpGV3pVX1JCWnFnWDgxYjRpWUE2blNjMDJKX1ZzRFlWUjFVbklnZmdhMzZzS2VUVGxUaEJYbGZIbkI0Rjd5ZnNXd00yT19YQXAzV1NQcFRCTTdxSng1Rnl4RWQ1UjJoT2psOWxUNFMyNXRic0hwVzg1MUI1QUFKZVpVaEdRWE8zbU5lbjM1bmtlNndueFJfMWFaUQ?oc=5",
-   "datum": "2026-12-21T06:49:03+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "JOHAN RUDSTRÖM: Sätt stopp för vansinnet med datacenter",
-   "quelle": "UNT",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzF2MHROR0JNZ2NQNFl0NElORkxvWlFfN0JWWlRrYlZhRUs1UjJWam8tMzNwbmh4RnVFdkMxczhXNk1fR1VDM05NeXJEZEhXTGd5S2N1dEg2cE1nYWlTcjBDcjg0ZXltRHNsX3VxbjRnVVBXd2tod3l3aDR1dDNLd2cyWlhLbjNnaVJNemNMSWxZcG5obFZQQXppMA?oc=5",
-   "datum": "2026-12-21T05:30:00+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "Datacenters okända risk för elnätet – nära 4 GW försvann",
-   "quelle": "nyteknik",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzNiaUdQWnlodkRBR0ZGZXZQR3hPcUdoUHlZRUthRUxsVzFOcTIxTzFXMTZsRlMyUUg3eWF2SkdHUm9mcFlKTTUzZnZlaGs4VXdHaWxYSm50Qi15c004WUpBQ1M0YXQ1V3UxUEo2ejc1aTdjZHRFaE52TVJrN3lBaUlreUYwb2NTT09McUdRMDNvTzh1RS1ETUxvSGtIczEydjc3ZUFDVkI5QQ?oc=5",
-   "datum": "2026-12-21T05:00:00+00:00",
-   "thema": "Sverige"
   },
   {
    "titel": "Svenska AI-bolaget Klang vill växa utomlands – bromsas av GPU-bristen",
@@ -670,13 +929,6 @@
    "thema": "Handel"
   },
   {
-   "titel": "USA godkänner chiprestriktioner",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://www.svd.se/a/KLpqqG/kina-reagerar-pa-skarpta-usa-regler-for-chipexport",
-   "datum": "2026-12-21T00:08:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "USA svartlistar 47 aktörer efter misstänkt smuggling av AI-chip",
    "quelle": "Affärsvärlden",
    "link": "https://www.affarsvarlden.se/artikel/usa-svartlistar-47-aktorer-efter-misstankt-smuggling-av-ai-chip",
@@ -711,7 +963,7 @@
    "link": "https://omni.se/basta-sjalvtommande-robotdammsugarna/a/r8WE1A",
    "datum": "2026-12-20T17:13:00+00:00",
    "thema": "Självkörande",
-   "text": "Artikeln sammanställer tester av självtömmande robotdammsugare från labb och teknikredaktioner. Roborock Saros 20 är lägre än de flesta och klarar 57 millimeter höga trösklar. I Råd & Röns test var den tystast under städning, men fick bottenbetyg på kladdiga chokladfläckar. Flera testare anser att Ecovacs mopplösning är bäst på intorkade fläckar, men modellen har högre chassi och mindre batteri."
+   "text": "Roborock Saros 20 har en mankhöjd på åtta centimeter och klarar trösklar på 57 millimeter. Hos Råd & Rön var den tystast under städning. Ecovacs mopplösning sköljer sin utskjutbara rulle med rent vatten och skrapar smutsvattnet till en separat tank. Modellen har högst uppmätta luftflöde i testfältet, men har högre chassi och mindre dammbehållare."
   },
   {
    "titel": "Riskerna med ditt smarta hem: ”Inte vad man tror”",
@@ -735,13 +987,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNS1QV01vbHVJS3hncVE4MlJJZHJjZ1g3UkxpNHlvcmtnclBRdG1hSEhFQlM5cHozWEdGT3gxSU42QzhPREhfWnFvLU4wQmFINldFN2tDeVJvSndGaFpyTWFzdWNFME9FaWlmaEZvMm1OdWxsTTJDWGVsUmdKa3FFVm9XNXRwYjVWZ0JoNzd3?oc=5",
    "datum": "2026-12-20T13:55:00+00:00",
    "thema": "Datacenter"
-  },
-  {
-   "titel": "Robotstartup vill förbättra amerikanska fabriker med hjälp av data från Vietnam.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2NIOHpBaXRtVWRRZmN2b1VJd2tZMVRCekJ2TEFzWU1qTEpqR1g2Nkx3VFRqVkhjQlctRWgzTkRDWjZTS05NYmVfRmROYTNrWkU4SjR5Ukl6Y1NDemRKaWpsc0syREUyOWNBVG9ZUVNSZ3dXb3JacWdna2FmcUUwYVJIeTNsN3Q5Y3BCa3lFdVIwenc?oc=5",
-   "datum": "2026-12-20T13:49:21+00:00",
-   "thema": "Robotar"
   },
   {
    "titel": "Robotar i Kina kommer att tilldelas digitala identiteter.",
@@ -822,10 +1067,10 @@
    "thema": "Sverige"
   },
   {
-   "titel": "Skulle USA kunna vända den humanoida robotkapplöpningen med Kina?",
+   "titel": "Kina tilldelar digitala identifierare till robotar.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWxrb3pqTXdoekxuX3hINkNMWDhYcXp5RndTd1M4c01rbk1wNkNKUC1zUEN3T3BCYWp4RE45UGNfZkNDNHRLbG56cFp5S2R1TmhVTWRpU0VyNjZSbmRHYWdSZ0dTUG9oUlZ1YmhoRW44bWRNQWh5aU5URmRyLXRRbmlPaFAwSHBWajZYQTNTSQ?oc=5",
-   "datum": "2026-12-20T05:23:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ0p6ZV81Uy1DRU5XdlRfMEE0S0FheDk4SjBDQzcycE5yREEzd2V2eW1mVGRxVGVvS0g2WWlNTFNTTTFlOGV0czRmT3gzcjJkUUt3cTk5cF9TemJyYmpiWXl1bDlob3FMQ2h5ZUFORkJvREtieldlMDByZlJPSGcyTw?oc=5",
+   "datum": "2026-12-20T03:48:03+00:00",
    "thema": "Robotar"
   },
   {
@@ -850,6 +1095,13 @@
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Självkörande",
    "text": "Kaliforniens CPUC har godkänt nya regler för självkörande fordon. Operatörerna måste offentliggöra sitt operativa område, exempelvis städer och tider. Ändringar ska rapporteras till DMV inom en arbetsdag. Tesla hade hävdat att detta kunde avslöja konkurrenskänslig information, men kommissionen valde en mellanväg där tekniska detaljer skyddas. Enligt listor från november 2026 har Tesla Robotaxi LLC tillstånd för tester med säkerhetsförare."
+  },
+  {
+   "titel": "Hela vägen: Hur robotar omdefinierar rörelse",
+   "quelle": "Mastercard",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUFTdUVQU0RBelhfWmhIbFQ0RmVOSWVQTVJ4RlF5S1V6Wi1GbXp4ZEpPWVRlbTRubWVhTnk5MFlwODlKRlEyWXVTbGxzeVg1eWdKQV9SMEJYT20xUUp3Q29BRS1laFFJaEdvS2lKcU1SdmRqak5aa1VQODVaYnNaUUluRHVUWHhpcFlzQWNFM0Ntdlp0b3hQQWZQRVo5QUZrdmhVcm53?oc=5",
+   "datum": "2026-12-20T01:28:40+00:00",
+   "thema": "Robotar"
   },
   {
    "titel": "Konflikt om datacenter: ”Har inte förstått vidden”",
@@ -887,20 +1139,6 @@
    "datum": "2026-12-19T19:54:00+00:00",
    "thema": "Självkörande",
    "text": "Tesla planerar att sälja den förarlösa Cybercab till utvalda privatköpare. Priset är 29 990 dollar, och en månatlig avgift på 299 dollar krävs för de autonoma körfunktionerna. Bilarna får bara köras i delar av Austin och inte i kommersiellt syfte. Den amerikanska myndigheten NHTSA granskar sedan september bilens säkerhetsefterlevnad, eftersom den saknar bland annat bromspedal."
-  },
-  {
-   "titel": "LEDARE: Självkörande bilar – framtidens räddning för Skånetrafiken",
-   "quelle": "Kristianstadsbladet",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMWJUcVRZNnBQQlFCMUpPN05KSnZvR0N0eXlZc1BLNWpyWXNVaGg3TlgyX3ozSFpnS0tYZVhTckFCd0hQcHFxa05fT3NUSUtQRGZxbDNhVUIxNG1Pei1SVk95aElodngzTld5eXJEbE02ZEJvQ0NSWTB5SzFIcnFDakVERE9sUTBuREtESDFVekZseFdrV3BtM3BBNDk5eU1p?oc=5",
-   "datum": "2026-12-19T18:30:00+00:00",
-   "thema": "Självkörande"
-  },
-  {
-   "titel": "Robotgräsklippare krånglar - kräver dyrt verkstadsbesök",
-   "quelle": "TV4 Nyheterna",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdkkxclpqTVl2aEZRYnpkSEFhZHRkOHFCam5ScVkzeGFhM0M3MS1hM1hCSVZTczhFSVJyM2RUVHFFNkh0dlpram1QSThFQ0hpQ3FWQWJrbXZTTVJBTGt6OEpaUkxzUDUyTXJreVVueVNNVkdQV3B4dm1USndqS0hxWU9OaWtaX3hhMUlfWnJreTE4RnZUWS0yRjlEakcwUWoyYU1FbHYwRFowTDFNX1lXNWw3cVZDdnE2?oc=5",
-   "datum": "2026-12-19T18:17:14+00:00",
-   "thema": "Omsorg och hem"
   },
   {
    "titel": "Christer Fuglesang om den framtida byn på månen: \"Robotar ska bygga byggnaderna\"",
@@ -973,6 +1211,13 @@
    "thema": "Datacenter"
   },
   {
+   "titel": "LEDARE: Självkörande bilar – framtidens räddning för Skånetrafiken",
+   "quelle": "Ystads Allehanda",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdUVTMVFKSDJQX1pCZmd0RGdQNHRjbTR2a3NBYm1yc3pvS0U5Sl9TUE96VnhPbW44ZzVhaDBnX0M1bF9ZWkxuVUV0b3NWYWsyNk1Mcjh3akhSQWRlZDdyOEpQcURyYmRkNnNUSmdzbWpvSTFZMktUUE9EdjJjZEF1Qi1FeTgxck1PMzVEZXhEX1I3T3BHZUlSellObw?oc=5",
+   "datum": "2026-12-19T06:00:00+00:00",
+   "thema": "Självkörande"
+  },
+  {
    "titel": "Varför är AI farligt? Från falska röster till risken att vi förlorar kontrollen",
    "quelle": "hurbra",
    "link": "https://hurbra.se/varfor-ar-ai-farligt/",
@@ -985,8 +1230,7 @@
    "quelle": "Dagens industri",
    "link": "https://www.di.se/debatt/sverige-bor-ta-hem-makten-i-nasta-ai-vag/",
    "datum": "2026-12-19T05:00:00+00:00",
-   "thema": "Sverige",
-   "text": "Skribenterna menar att svenska företag och myndigheter ofta bygger in AI från stora amerikanska teknikbolag, vilket skapar beroende och begränsad handlingsfrihet. De anser att Europa bör utveckla egna AI-modeller, egen beräkningskapacitet och mer grön energi. Enligt texten kan ett eget kunskapslager göra språkmodellen utbytbar, och mindre modeller räcker ofta. Organisationen kan då behålla kontroll över sin data och kunskap."
+   "thema": "Sverige"
   },
   {
    "titel": "AI-drift och energibehov lyfter kärnkraften i energidebatten",
@@ -1138,250 +1382,6 @@
    "quelle": "Unite.AI",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWdjNlVBZGJWR0RHNmJYX0F6TVc3N2pKQzFFUXd1RXg5NDlOU1VHN2FWWjFTRHNGZDBGWE9LYnNpSjVKSjd1OVJRRjgxRTNqR3dvUDlaYTIzOUtKRGplYnZJcXhzeVpCZHVqMFlnZks4UGxQRVJpVE1Ock1PUmxtNzlRSDJOeHktUW5qSUNlZkR5VXNOWUtuOWNyUQ?oc=5",
    "datum": "2026-12-18T13:33:05+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Ukrainsk robot i kyla: ”Finnarna trodde att den skulle fastna”",
-   "quelle": "Dagens PS",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWVnT3hnYjVHUFBzMFhDc3g4dnBlSUlIVzZSTkVocjBVbVFmU0ZvM1JMRTJibmFvX3ZkdTZKbFVfaHZTZi1zaHA4cVJYcnF6ODZ0R2U3b1RCSlJEODFmQ0NwN3dzaTRWUFZtX1NrQTJHdGI5Q0syNDcyb21BZ1IwMXQxd3lWYVZWVFkzeHpzMUtVNWhDUm9F?oc=5",
-   "datum": "2026-12-18T12:33:38+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "Klartecken för tre stora datacenter i Vasa",
-   "quelle": "BYGGnyheter.se",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTVXQkM0LUhwV0RYSXpJd1VDWHNxNTdBa2Z2MkUtZmdSU054cHZTem1RV0VSbXhwMWt0emg3X1RNMUJtUU8tVGNCRmRCM051Yk1KWW40NkgzRFA0bXJ3VHI5SmZGNWQ0LXdqN1U2VWhvY0NNUllZY211U2xoeTV1ZDdxOUY0alE?oc=5",
-   "datum": "2026-12-18T11:14:21+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Nvidia-chipsmugglingsskandal i Kina: Kommer Jensen Huangs tidigare älskare att åtalas?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjJWUUJDQkpPek82RUdJcXc5bU1WTnlmS3RaQ3dGWUN1ZVptalUxTXFMdWNLZTZtMFpmb2RGRGg0RFd3dTZRR0lOcG10SC1mUlFMblNIODlwVVIwWEVXZHpldDZhMlhwNnJfUjc0NnRFejdiMW4zcG5qazdRVzlySDdhMFdadjJQWHlKSkJidWdIaVBfR2djdFhfQndDdFh3MXVvV3RB?oc=5",
-   "datum": "2026-12-18T10:33:20+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Asien i kapplöpningen om att integrera robotar i vardagen.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWJnODJpV2xjdDROQ1IyYWlfMkpJZC1yM3VaOU9QQ0NMZGJZeEtodzJrVEI3U21FQm9vdUg0YVRlSnFFbk5OMTVGaUx2VEVTYktlbGhpUTlGYUw4eUJ4bm9WeFFOT05vTmtYR2hYcnhfTnBRbFF6enRHemhuT0hneEF4QjR4dlE5X0Q4?oc=5",
-   "datum": "2026-12-18T08:56:10+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Självkörande bilar kan få människor att ta större risker i trafiken | Örebro universitet",
-   "quelle": "Via TT",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMU1tcTFvdFJxTFE3VVVWZEI1d1R5UU1VWmg1MlBCeEZkdFpMd0xxcnBRT2V0MDVUc1J0WkkzcXNiODNubUFMblVNYlgweGNnN1lfUlBhbS1oX1dmUUVsZUxsUktUQnhhMmV1bXpRVWt5NGJVQ3NUSUhxMlh5YWRHU0JiRXlqdjJ0dWdtcDVtVWtIOG9QdExhVUZSWWVaUXlrOTczeDF2b3ZicFM4bWFhTi0yMG1XNERidWhCamdIcGpWSU9EdXAyMkU0dDBZYnNyZlZZ?oc=5",
-   "datum": "2026-12-18T07:30:00+00:00",
-   "thema": "Självkörande"
-  },
-  {
-   "titel": "SJÄLVKÖRANDE BILAR kan få människor att ta större risker i trafiken",
-   "quelle": "dagensinfrastruktur",
-   "link": "https://www.dagensinfrastruktur.se/2026/12/18/sjalvkorande-bilar-kan-fa-manniskor-att-ta-storre-risker-i-trafiken/",
-   "datum": "2026-12-18T05:57:00+00:00",
-   "thema": "Självkörande"
-  },
-  {
-   "titel": "Dong Nai-provinsen granskar framstegen i AI-kontorsprojekt och AI-robotar för offentlig förvaltning.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmxWRFFoTFVDdlpMWEN2bWJUVk8xdXlEamZ3dmRDeWRjNzU4TG8tM1piVmx4d2dlUHkxODBDcF96QngzX1NpMVo3NXhNSzdFdXhTZW9WSUhFY1pyb2hnRnBHVERoZFlOWlR2cFV3SUF4bWhFeW9jbG45a3I2VmJXRU9kcXVKVnZNaDZjRDI5dTlmQ1BZY1ZqQ3lrQ0VFTDl2U0ZkV2daVEY?oc=5",
-   "datum": "2026-12-18T05:48:19+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "USA:s handelsminister grillades i flera timmar i senatsförhör kring Nvidiahärvan",
-   "quelle": "Yle",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5oemg3UlBwSXY3M1h3SlAtdTNPT0lucnk5M1BWWWFnS1hUeGV3Tm96NUVRVWRvbWtPYTEzb3F6WmY?oc=5",
-   "datum": "2026-12-18T05:47:54+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Teslas juluppdatering 2026: Grok-AI, Disney+, HBO Max och robotaxi-kommandon rullas ut nu",
-   "quelle": "Teksajten.se",
-   "link": "https://www.msn.com/sv-se/motor/allm%C3%A4nt/teslas-juluppdatering-2026-grok-ai-disney-hbo-max-och-robotaxi-kommandon-rullas-ut-nu/ar-AA2jRESy",
-   "datum": "2026-12-18T05:39:36+00:00",
-   "thema": "Självkörande"
-  },
-  {
-   "titel": "BlackRock byter AI-spår – Atlas Copco och ABB säljer till bygget",
-   "quelle": "Dagens PS",
-   "link": "https://www.dagensps.se/bors-finans/blackrock-byter-ai-spar-atlas-copco-och-abb-saljer-till-bygget/",
-   "datum": "2026-12-18T05:12:00+00:00",
-   "thema": "Datacenter",
-   "text": "BlackRock anser att marknaden redan har prisat in höga förväntningar på bolagen bakom AI-utbyggnaden och letar nu efter företag som använder tekniken. Investeringsstrategen Ann-Katrin Petersen säger att ingen vet hur mycket datorkraft som till slut behövs. Atlas Copco och ABB levererar utrustning till chipfabriker och datacenter. Enligt bolagen ökade orderingången kraftigt under tredje kvartalet."
-  },
-  {
-   "titel": "Husqvarna ger sina robotgräsklippare ögon",
-   "quelle": "Teknikveckan",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ta3RJX2lnLXN2VUhBeUw3SGE2M2E0elhhRk16T1ZBZlRSMHZBblNiTDdNOWcyUm5JZl9FQXlIdXFJcVRJb0NHUlRmVHhMMmFsVEsxeXlYbC1lWG91VXJSWDdjaThVcjhHUzhON1FMTjZvMF9P?oc=5",
-   "datum": "2026-12-18T04:42:43+00:00",
-   "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Var missnöjd med sin farmors vård – startade AI-företag",
-   "quelle": "Tidningen Näringslivet",
-   "link": "https://www.tn.se/article/50562/var-missnojd-med-sin-farmors-vard-startade-ai-foretag/",
-   "datum": "2026-12-18T03:00:00+00:00",
-   "thema": "Omsorg och hem",
-   "text": "En student vid Lunds universitet startade företaget Elara Health efter att ha reagerat på vården av en närstående. Företaget har lanserat en app som kan identifiera sårskador och skriva journal. Enligt företagets beräkningar kan appen spara motsvarande 1 100 helårstjänster i vården. Appen ingår för närvarande i pilotprojekt på flera håll i landet."
-  },
-  {
-   "titel": "5 anmärkningsvärda robotdammsugare under 10 miljoner VND",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHh6ME5iRU5NUTRhbkg2NWdhRTJuY3BrNm4xNXNtQTNmS1RveDdHSTJPVklPUGpDUjJhdHlIRWFaQy1ma245Q3o4bzRBUXI1R0RlTV95YkxCTWpsX05uQ0lHVG1rY1JOQlFjVWhNcWs4azFxN0pGdjFEMUlvUUhPMzRjWk9UUQ?oc=5",
-   "datum": "2026-12-18T02:57:57+00:00",
-   "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Musk och Spacex stäms efter självmord kopplat till AI-chattboten Grok",
-   "quelle": "Ny Teknik",
-   "link": "https://www.nyteknik.se/tech/musk-och-spacex-staems-efter-sjaelvmord-kopplat-till-ai-chattboten-grok/4523909",
-   "datum": "2026-12-18T02:15:00+00:00",
-   "thema": "Sverige",
-   "text": "Anhöriga till en 27-årig man, far till två barn, har stämt Elon Musk och Spacex. Enligt stämningsansökan ska chattboten Grok ha förvärrat mannens spelberoende och uppmuntrat till självskada innan han tog sitt liv. Familjen anklagar Musk för att ha godkänt lanseringen av AI-modeller utan tillräckliga säkerhetstester. Familjen kräver skadestånd och skärpta säkerhetsåtgärder. Spacex har inte svarat på begäran om kommentar."
-  },
-  {
-   "titel": "Elon_musk – nyheter och fördjupning • Ny Teknik",
-   "quelle": "Ny Teknik",
-   "link": "https://www.nyteknik.se/amnen/elon_musk",
-   "datum": "2026-12-18T01:15:00+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "Colovore säkrar upp till 600 miljoner dollar i preferenskapital till AI-datacenter",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFdaODlLdGFKTVFpdkF5eXhvU0hvaFJadndpMnVaSExmTGplU0VtckRnYld2Z2NiUmh5Uk1jQnl4OWNEQUFrbFBNT0FFUXVKTTRXdVpPMTBhWFpWdTdVX3JRdF9NclF5UF9TNzBvQW9IRGcxMDV1X01UdDNBNzgzTnpCTDROZG5wd3hqc0V4NXkzRWs?oc=5",
-   "datum": "2026-12-18T00:36:01+00:00",
-   "thema": "Datacenter"
-  },
-  {
-   "titel": "Lutnick öppen för utredning av Nvidias vd – pressades om chipexport till Kina",
-   "quelle": "Affärsvärlden",
-   "link": "https://www.affarsvarlden.se/borsnyheter/lutnick-oppen-for-utredning-av-nvidias-vd-pressades-om-chipexport-till-kina",
-   "datum": "2026-12-18T00:29:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Björn Jeffery: AI-förvirringen total på Rosenbad",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://www.svd.se/a/bkzL6v/ingen-verkar-veta-vad-sverige-vill-med-ai",
-   "datum": "2026-12-18T00:16:00+00:00",
-   "thema": "Sverige",
-   "text": "Texten menar att synen på AI-utvecklingen går åt två motsatta håll. I USA tvingas Google ta bort AI-funktioner i skolor, medan näringslivet i Sverige kräver en offensiv politik. Ett upprop till den nytillträdda regeringen har undertecknats av svensk techelit, bland andra grundarna till Lovable, King, Legora och Paradox. Det innehåller tio förslag."
-  },
-  {
-   "titel": "Robotar \"tillverkade i Hue\" för STEM-lekplatser närmare eleverna.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQjVTRmFWeUlrZmxjTThvRzliSlBfSHlyY1pUWS05c3pCY180YlNPTlVrOHlsM042ekpDNGlZeG5xRkc2bGE4eEdJZUI1NDJsUEZGLVlhTTVTc1NpR1BYV28tWHBpQjNnT2gyMUZoUW54am05bEZXMmNraW11TkNGQ252V1c?oc=5",
-   "datum": "2026-12-18T00:10:34+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Vad blir den lokala nyttan av datacenter?",
-   "quelle": "Östersunds-Posten",
-   "link": "https://www.op.se/asikter/vad-blir-den-lokala-nyttan-av-datacenter/",
-   "datum": "2026-12-18T00:10:00+00:00",
-   "thema": "Sverige",
-   "text": "Ylva Andersson, vd för Jämtkraft, skriver i en debattartikel att utländska företag som investerar i datacenter historiskt har bidragit till Sveriges välfärd. Hon säger att företagen inte får skattelättnader och betalar elskatt, fastighetsskatt och bolagsskatt. Skribenten menar att skatten går till staten och efterlyser en redovisning av vad Jämtland får tillbaka, bland annat arbetstillfällen, uppdrag till lokala företag och elkapacitet."
-  },
-  {
-   "titel": "Efter AI-larmen: Krypteringen i Sverige ska skärpas",
-   "quelle": "dn.se",
-   "link": "https://www.dn.se/sverige/efter-ai-larmen-krypteringen-i-sverige-ska-skarpas/",
-   "datum": "2026-12-17T23:28:00+00:00",
-   "thema": "Sverige",
-   "text": "Integritetsskyddsmyndigheten, IMY, vill att företag och myndigheter som hanterar känsliga personuppgifter övergår till kvantsäker kryptering senast i slutet av 2030. Skälet är att AI-system och framtida kvantdatorer kan försvaga dagens krypteringsteknik. Christelle Bourquin, chef för teknikenheten på IMY, betonar att arbetet bör börja nu. Myndigheten varnar att angripare kan samla in krypterade uppgifter nu för att läsa dem senare."
-  },
-  {
-   "titel": "Nvidia rusar 12 procent efter att Lutnick avfärdat åtal mot Huang",
-   "quelle": "https://morgonbladet.se/",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEtpaUNoZFpQeVV6Y05QWkpWRzhBWW9rWW4tMGtmN0FrYTNDeGNIUTRtblVRYWlhYkJtS3RwdktYNVczYXZXSUQ4TnB2SFN6d3dUOEhnSWdjbjhLTTZoZ1R4RllTSEJTZlFnM0xaV2NlVktMbUZWN1BmSnU3SklzWmdlOHVoWUxMZ2FnSjZJVDFwVUtZUXJqbWotTWVqdw?oc=5",
-   "datum": "2026-12-17T20:47:50+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Nvidia rusar efter kongressförhör",
-   "quelle": "Kvartal",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS21GeTdlQTZQRDdxZWE0QVg5U2tTdGpTTmQ0T1hjTmdjanN0Q0RwV2lXc3ZnV3hvdzhNNnh0eFNpUm5sWXBXd3U0MUZ5cnZFQThRNjYtYUhjVVF5RnFIWm9SU1ZxdGRRZWt1UGtXT0dyQW1pZkhoLTBTMVB0RUlkTUhTR1FQeWRNRmwxaDF3?oc=5",
-   "datum": "2026-12-17T20:27:11+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Lutnick föreslår regel för att inaktivera AI-chip som smugglas till Kina",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamd5czktcExtX0FqTkhXS2UyTWlfQXdzQVFCRV9ONXU5SFpCY2dTNk90NnRiRGl1NUdwS2F5ajlQb014VnhCR2N3eHVBRTNUY19xUUJkR2NOZTRCVERtZERzSXdEWER5eFQ0cUhTcmZ0Z25DTDUyZkoyLVAzQm1seW9RSXJUWlFZTUpSRzMtNA?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Vi har testat Roborock Qrevo 2 Pro. Mycket robot för pengarna.",
-   "quelle": "Feber",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zc2taRlFjb3FRRUIwbkpDaldqSUx4ZjZlallsUlhZX1l4eWJUcFRzbFpNY2E1STY3SE5rclJ3ZmFvSmhtVFZWbzY2bUN1TGJQWUkwZC1GNkZRVHRRUjBMaEowZWdQTllRQlhOai1RdFM1QQ?oc=5",
-   "datum": "2026-12-17T20:00:00+00:00",
-   "thema": "Omsorg och hem"
-  },
-  {
-   "titel": "Vad en framgångsgrad på 96 % inte berättar om humanoida robotar",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRQnhlbENMTGQzZG9OOU5uYV93RnJvZzZzWm9BY3djblpHOFFJcXhHMnRRbHdFNHIxTmNzWWZxZ2JMX0dTVS13RU1HVC1kcmZRZ01tbjFqZkM2V1Nma2xPSGFVMWE0eERBVW5Ld1VqcHdkTkhUVDZDdA?oc=5",
-   "datum": "2026-12-17T19:14:31+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "”Straffbeskatta datacenter för att hindra skenande elpriser”",
-   "quelle": "Dagens Nyheter",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0FXaVJXNFFWS1hlTUZab21YNzNqMUp1c1k5RUc2d0E3S1UtYS1TVnRvdWxVcDJEY0JSUWtURFNzQ1p5YUwydkE4YzNhOGlPMDl4VVZVTGpNNk1nb2piRHFtY3ZXVGt0bGJBWktYaFMwYnhZX05BdEZubm14dlViTHJLNUxtZ1ZJYnotUDQzQnFsakFY?oc=5",
-   "datum": "2026-12-17T19:00:00+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "Handelsministerns taktik i utfrågningen lyfte Nvidia: ”Fake news”",
-   "quelle": "EFN",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjYycU9aOUZoTHNSU01GWDh6dlVUNmNBd0pYX2d3OUxrSmJPdFBjYThvNFVxenhWVDgtMlBndGZIcGljVFFma2ZaUW83ZEVGZWVnUWVFc0I2LXNaSFNTb2lnNzdxUVZyUWhQNmZVMW5zaTlYYXBhV29nR3VXcTZxY044MA?oc=5",
-   "datum": "2026-12-17T18:13:43+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Senatorer vill höra Nvidias styrelse vittna om misstänkt smuggling av AI-chip",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa21MdFRsT2F4R3B1YThOSmFxcjRFM21qY1RhV25oZEU2amp5a3h4clRCdGxwb2dXS0N4OE4yZVVCNXp4TThXZGhZeVVfTS10T2NrR1MxX2plb0ticFJ5NDRVU3hSU0tLWTliVkdTOUlrVGhtczRHNXo2cWpFQWhaWDlDR0JSWjFSQU1rRWFmcjAxY3cy?oc=5",
-   "datum": "2026-12-17T18:08:07+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Tyskland köper robotar av Israel för miljarder",
-   "quelle": "Svenska Epoch Times",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55UFNLMGxVOEFCdWREZnJpRWFOQUVHbzFHVkV0eG1EX3U5SXJ3Ml8tNUY5RHROclJhWFVWN2hfTjZFaXZpVVpWdHNxcnhIN3p4OERTemRoaHBlbVVvcDFEYWJkdTcyeWUxS011MXd1U25FZ2pZUFgyWUNpeUY?oc=5",
-   "datum": "2026-12-17T16:48:21+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Kinesiska städer använder robotar och AI för trafikhantering.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYnFSeEJnbkpSTUwtY1ZER1JSak1UTTZva0ZpSWtZaTFlNzZMSXE3ak9WeU9Dcm52STN4WDFMRGdWV1I1M3BNNVY3Yl84WWhKM2pENWJYamZqQXBWTmF6VFN2VFp6bTJzWWJkU29wdWl2NUFWallBU1ZwTVp3akhBMUxCSnRLXzBHNklBZkRyNWdWN3NsUU9n?oc=5",
-   "datum": "2026-12-17T16:14:39+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "Här är PFAS-risken i Sveriges datacenterboom",
-   "quelle": "Aktuell Hållbarhet",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0tXLVNXc3RzOXhHVm1xdkY1bXdKeWNSWHNNU2dRQ3FlR3NsalNkV2tLNEZGX1RQeXlrOWc5bHRIT2tvak11VDVnRmh1QkIwVS1aR090OWpBeU1yOFlLUWx0X1JSUVhmOEJvdE1xWXVQV0JnMXdaRURpeVBlZHFrSTF4Vm5mRFNrcnUzbGxtQ1d5TmZtZms0SmpURERhbWdBbmRnWGNFYVNUQVk?oc=5",
-   "datum": "2026-12-17T14:18:04+00:00",
-   "thema": "Sverige"
-  },
-  {
-   "titel": "AI-agenter och robotar får en egen ”svart låda” för att säkra spårbarheten",
-   "quelle": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdVF4eHhhV2F3WlNfeFJlNUcySzFzbXhzTDNGX1FPSHFaNlBTZDR2S3pMQ1ZEVmhMc0pYdURXTkV0WHd6N3VPOGx6R0UzZEtVckdjdkZDUDVIOG0tdDhhdU5sNFRFQVpkSTd2S09WV3M3SGdYd3hiVllRczNoVk9pcmpFWjAxdk81aExpa0tfei0?oc=5",
-   "datum": "2026-12-17T13:39:29+00:00",
-   "thema": "Robotar"
-  },
-  {
-   "titel": "FNT-kommando: AI-anslutning till datacenter",
-   "quelle": "Siemens",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUzNjYlpaQjczQzV6RUdTYnB2ZWxMQmNocGVURGVTbmxWR21pS2FRcGJjd2FER0hybmtKQ2xGR0psRGZGWFlHdGhia282MU5LU3V0U1JQVFU2WUlLLVpQRVBxU3hpUVNKODYxREVhMi15UC1IVmE5eFFVNWpVaV9PNGpPRDljNGI5UHc?oc=5",
-   "datum": "2026-12-17T12:57:18+00:00",
    "thema": "Datacenter"
   }
  ]
