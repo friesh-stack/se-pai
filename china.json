@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-25T11:48:31.589067+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics visar tre robotar med två hjärnor",
+   "text": "ACE Robotics från Shanghai presenterade den 25 december tre robotar: XiaoMan, XiaoXin och XiaoTu. Alla tre använder två styrnivåer. En generell modell förstår uppgifter och planerar. En andra modell med namnet Kairos 3.2 registrerar omgivningen och styr rörelserna direkt i enheten. Enligt China Youth Daily är kopplingen till Huawei Cloud klar. XiaoMan är avsedd för små butiker. Enligt C114 arbetar ACE Robotics med en driftspartner för att använda flera tusen robotar. XiaoXin ska hantera hotellens tvätt, eftersom cirka 80 procent av behovet uppstår på natten. XiaoTu är en fyrbent robot för patrullering och stadsskötsel. Enligt C114 har den redan varit i användning i Shanghai och Tianjin.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00"
+  },
+  {
+   "titel": "Kina står för över 90 procent av världens leveranser av humanoida robotar 2026",
+   "text": "Enligt en rapport från ett kinesiskt forskningsinstitut har Kina nått en ny rekordnivå i produktionen av humanoida robotar 2026. Andelen av de globala leveranserna ligger på över 90 procent. Under första halvåret fanns över 400 färdiga modeller av humanoida robotar, och produktionen uppgick till mer än 40 000 enheter. För helåret väntas en produktion på över 100 000 enheter. Nyckelkomponenter som servomotorer, precisionsväxlar och sensorer tillverkas allt oftare inhemskt. Under de första nio månaderna exporterades nästan 17 000 intelligenta robotar till ett värde av 1,417 miljarder yuan. Experter räknar med att massproduktionen från 2027 ytterligare sänker kostnaderna. Industrin och lagerlogistiken kan bli först med att gå med vinst. En boom för kommersiell användning väntas efter 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00"
+  },
+  {
+   "titel": "Geely visar robotladdningssystem och AI-agenter på CES 2027",
+   "text": "Den kinesiska biltillverkaren Geely meddelar att företaget på CES 2027 i Las Vegas visar ett robotstyrt laddningssystem. Enligt företaget presenterar Geely också plattformen Super EVA, en AI-agent (programvara för automatiserade uppgifter) för bilbranschen. Dessutom planeras nya elektriska drivsystem och batteritekniken Golden Brick. Det ställs ut fordon från märkena Zeekr och Galaxy, bland annat SUV:arna Zeekr 9X och 8X, den elektriska minivanen Zeekr 009 och modellen Galaxy Battleship 700. Mässan i januari är Geelys fjärde raka medverkan på CES. Tillverkaren visar allt oftare teknik från sina bilmärken, från drivlina och batteri till AI i bilen. Uppgifterna kommer från Geely och beskriver en mässpresentation, inte en försäljningsstart.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00"
+  },
   {
    "titel": "Light Origins presenterar LightManip-0, en modell för många typer av robotar",
    "text": "Företaget Light Origins presenterade LightManip-0 den 24 december. Modellen ska kunna styra robotar med olika konstruktion och klara sig utan egen träning för varje enskild uppgift, enligt företaget. Dessutom kan utvecklare och forskare använda en offentlig testversion av programmeringsgränssnittet. Modellen bearbetar instruktion, kamerabild och plan i tur och ordning, och därefter växlar den mellan nya bilder och rörelsesteg. En översättningsmodul omvandlar rörelser till siffror och tillbaka till robotkommandon. Enligt företaget nådde en version i genomsnitt 43,8 procents framgång i sex uppgifter i tre digitala modeller av tvåarmade robotar. Det bästa jämförelsevärdet låg på 19,9 procent. I en intern simulering ökade framgångsgraden från 50,9 procent för den tidigare bästa metoden till 67,1 procent genom inlärning via försök och belöning.",
