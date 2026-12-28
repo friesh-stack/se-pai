@@ -1,6 +1,46 @@
 {
- "aktualisiert": "2026-12-27T11:26:44.250736+00:00",
+ "aktualisiert": "2026-12-28T13:41:38.423713+00:00",
  "meldungen": [
+  {
+   "titel": "Unitree släpper programvara för Dex5-S: stiftsnurrning och kamerastyrd fjärrkontroll",
+   "text": "Enligt eget meddelande från den 28 december har Unitree släppt två funktioner för robothanden Dex5-S som öppen källkod: att snurra en penna och fjärrstyrning med kamera. Snurrandet av pennan lärdes in i en simulering. Där hjälpte en modell till att förutsäga rörelser och kontakten mellan hand och penna. Genom försök och belöningar förbättrades styrningen. På den riktiga roboten känner en sensor av handen utan markeringar. Enligt företaget kan lederna snurra med upp till 402 grader per sekund (7,02 rad/s). Fjärrstyrningen behöver varken handskar eller särskild rörelseregistrering. En vanlig kamera fångar handens läge med upp till 30 bilder per sekund och styr med det de 22 rörliga axlarna, även fina fingerrörelser.",
+   "art": "KI und Chips",
+   "bild": "greifer",
+   "original": "宇树全开源 Unitree Dex5-S 转笔与遥操新技能",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/648.htm",
+   "datum": "2026-12-28T09:59:07+00:00"
+  },
+  {
+   "titel": "Chery sätter ut robotpoliser i Wuhu som upptäcker trafikförseelser",
+   "text": "Enligt biltidningen Auto Bild reglerar robotiska trafikpoliser redan korsningar i Wuhu. Wuhu är Cherys huvudkontor. Fler än 20 sådana enheter är i drift. Modellen SP-R1 är 1,95 meter lång, väger 112 kilo och rullar på fyra hjul i stället för ben. Den har en laserskanner, sex kameror och en sensor för lägen. Robotarna är kopplade till trafiksignalnätet och visar tecken med en arm, precis som riktiga poliser. De upptäcker förare av tvåhjuliga elfordon utan hjälm, fotograferar felparkerade bilar och svarar på frågor från förbipasserande. Från våren 2026 ska de också registrera rödljuskörningar. Utvecklaren AiMOGA betonar att enheterna inte ersätter poliser utan tar över rutinarbete. Var de placeras bestämmer de lokala myndigheterna.",
+   "art": "Regeln",
+   "bild": "robotaxi",
+   "original": "德媒探访奇瑞总部芜湖：惊叹机器人交警上街执勤，可识别未戴头盔、抓拍违停",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/531.htm",
+   "datum": "2026-12-28T08:28:32+00:00"
+  },
+  {
+   "titel": "Dexmal släpper öppen grundmodell DM1-Flash för robotuppgifter",
+   "text": "Företaget Dexmal har släppt grundmodellen DM1-Flash och gjort den fritt tillgänglig som programvara med öppen källkod. Modellen har 5 miljarder parametrar och ska lära sig bilder, röstkommandon, logiskt resonemang och rörelser tillsammans. Enligt företaget finns modelldata och kod för användning på GitHub och Hugging Face. I ett test med riktiga robotar, med 178 uppgifter och 534 körningar, lyckades 336 försök. Enligt företaget motsvarar det en framgångsgrad på 62,92 procent. Föregångaren DM0.5 nådde enligt Dexmal 24,16 procent. När det gällde att stapla föremål steg andelen lyckade försök från 15,8 till 64,9 procent, och vid överlämningar med båda händerna från 9,5 till 57,1 procent. Enligt Dexmal förtränades modellen med mer än en miljon timmar robotdata.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+   "datum": "2026-12-28T06:59:01+00:00"
+  },
+  {
+   "titel": "AgiBot presenterar den humanoida roboten NORA den 29 december",
+   "text": "AgiBot planerar att presentera roboten NORA den 29 december klockan 14:30. Enligt företaget är den världens första robotidol, alltså en humanoid robot för underhållning. Tekniska data, funktioner, pris och försäljningsplaner är ännu inte kända. AgiBot har använt robotar inom underhållning under en längre tid. Vid en show i februari medverkade över 200 robotar i tolv programpunkter. 24 robotar av typen Lingxi X2 inledde showen med en dans som styrdes gemensamt. Enligt tillverkaren kan Lingxi X2 i en ny ungdomsversion se, förstå tal och känna beröring. Dessutom visar den över 30 ansiktsuttryck och rörelseeffekter och talar mer än 20 språk. Nyheten kommer från IT Home.",
+   "art": "Humanoide",
+   "bild": "p_h2",
+   "original": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/048/237.htm",
+   "datum": "2026-12-27T12:11:40+00:00"
+  },
   {
    "titel": "EngineAI meddelar att robotar själv kan åka rulltrappor med AWKN",
    "text": "EngineAI meddelade den 25 december att deras robotar kan gå in på och av rulltrappor på egen hand. Enligt företaget gör modellen AWKN detta möjligt. Ett rumsligt minne håller koll på trappstegen, och en förutsägelse visar var foten ska landa när steget inte syns helt. Detta är hittills bara bevisat med en video från företaget själv. Vilken robot som syns i videon, liksom framgångsgrader och testplatser, framgår inte av rapporterna. En tidigare demonstration i en fabrik kördes med hjälp av maskinen och molnet, alltså datorer på internet, och räknas enligt företaget inte som självständig. Tidigare presenterade EngineAI ett navigationssystem för städer som enligt företaget gick stabilt i över 200 timmar. En tidplan eller kommersiell användning nämns inte.",
